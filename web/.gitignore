@@ -45,3 +45,6 @@ next-env.d.ts
 # tool-generated files
 AGENTS.md
 CLAUDE.md
+
+.vercel
+.env*
