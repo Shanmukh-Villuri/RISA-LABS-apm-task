@@ -1,0 +1,982 @@
+{
+ "2025-01-31": {
+  "target_version": "Attendee launch plan",
+  "visitor_goal": 1800,
+  "budget": 240000,
+  "totals": {
+   "spend_inr": 10950,
+   "impressions": 28143,
+   "clicks": 1028,
+   "landing_page_sessions": 821,
+   "identified_people": 211,
+   "high_intent_people": 133,
+   "registrants": 96,
+   "confirmed": 55,
+   "cancelled": 5,
+   "waitlisted": 1,
+   "interested_only": 35,
+   "visitors": 0,
+   "walk_in_visitors": 0,
+   "two_day_visitors": 0,
+   "manual_only_visitors": 0
+  },
+  "campaigns": {
+   "C01": {
+    "spend_inr": 4300,
+    "clicks": 449,
+    "identified_people": 103,
+    "high_intent_people": 64,
+    "opted_out": 0,
+    "registrants": 44,
+    "confirmed": 23,
+    "visitors": 0
+   },
+   "C02": {
+    "spend_inr": 0,
+    "clicks": 0,
+    "identified_people": 0,
+    "high_intent_people": 0,
+    "opted_out": 0,
+    "registrants": 0,
+    "confirmed": 0,
+    "visitors": 0
+   },
+   "C03": {
+    "spend_inr": 0,
+    "clicks": 0,
+    "identified_people": 0,
+    "high_intent_people": 0,
+    "opted_out": 0,
+    "registrants": 0,
+    "confirmed": 0,
+    "visitors": 0
+   },
+   "C04": {
+    "spend_inr": 3150,
+    "clicks": 247,
+    "identified_people": 34,
+    "high_intent_people": 26,
+    "opted_out": 0,
+    "registrants": 9,
+    "confirmed": 3,
+    "visitors": 0
+   },
+   "C05": {
+    "spend_inr": 0,
+    "clicks": 0,
+    "identified_people": 0,
+    "high_intent_people": 0,
+    "opted_out": 0,
+    "registrants": 0,
+    "confirmed": 0,
+    "visitors": 0
+   },
+   "C06": {
+    "spend_inr": 3500,
+    "clicks": 332,
+    "identified_people": 74,
+    "high_intent_people": 43,
+    "opted_out": 2,
+    "registrants": 43,
+    "confirmed": 29,
+    "visitors": 0
+   },
+   "C07": {
+    "spend_inr": 0,
+    "clicks": 0,
+    "identified_people": 0,
+    "high_intent_people": 0,
+    "opted_out": 0,
+    "registrants": 0,
+    "confirmed": 0,
+    "visitors": 0
+   },
+   "UNATTRIBUTED": {
+    "identified_people": 0,
+    "visitors": 0
+   }
+  }
+ },
+ "2025-02-28": {
+  "target_version": "Attendee launch plan",
+  "visitor_goal": 1800,
+  "budget": 240000,
+  "totals": {
+   "spend_inr": 135350,
+   "impressions": 392184,
+   "clicks": 12792,
+   "landing_page_sessions": 9823,
+   "identified_people": 1614,
+   "high_intent_people": 749,
+   "registrants": 1114,
+   "confirmed": 899,
+   "cancelled": 76,
+   "waitlisted": 36,
+   "interested_only": 103,
+   "visitors": 0,
+   "walk_in_visitors": 0,
+   "two_day_visitors": 0,
+   "manual_only_visitors": 0
+  },
+  "campaigns": {
+   "C01": {
+    "spend_inr": 23650,
+    "clicks": 2256,
+    "identified_people": 318,
+    "high_intent_people": 195,
+    "opted_out": 7,
+    "registrants": 226,
+    "confirmed": 195,
+    "visitors": 0
+   },
+   "C02": {
+    "spend_inr": 52800,
+    "clicks": 4088,
+    "identified_people": 647,
+    "high_intent_people": 155,
+    "opted_out": 44,
+    "registrants": 467,
+    "confirmed": 356,
+    "visitors": 0
+   },
+   "C03": {
+    "spend_inr": 24400,
+    "clicks": 1652,
+    "identified_people": 187,
+    "high_intent_people": 69,
+    "opted_out": 13,
+    "registrants": 107,
+    "confirmed": 75,
+    "visitors": 0
+   },
+   "C04": {
+    "spend_inr": 12600,
+    "clicks": 2220,
+    "identified_people": 115,
+    "high_intent_people": 97,
+    "opted_out": 4,
+    "registrants": 92,
+    "confirmed": 83,
+    "visitors": 0
+   },
+   "C05": {
+    "spend_inr": 7800,
+    "clicks": 823,
+    "identified_people": 95,
+    "high_intent_people": 60,
+    "opted_out": 5,
+    "registrants": 44,
+    "confirmed": 36,
+    "visitors": 0
+   },
+   "C06": {
+    "spend_inr": 7700,
+    "clicks": 1115,
+    "identified_people": 163,
+    "high_intent_people": 118,
+    "opted_out": 4,
+    "registrants": 131,
+    "confirmed": 112,
+    "visitors": 0
+   },
+   "C07": {
+    "spend_inr": 6400,
+    "clicks": 638,
+    "identified_people": 89,
+    "high_intent_people": 55,
+    "opted_out": 2,
+    "registrants": 47,
+    "confirmed": 42,
+    "visitors": 0
+   },
+   "UNATTRIBUTED": {
+    "identified_people": 0,
+    "visitors": 0
+   }
+  }
+ },
+ "2025-03-14": {
+  "target_version": "Attendee launch plan",
+  "visitor_goal": 1800,
+  "budget": 240000,
+  "totals": {
+   "spend_inr": 189575,
+   "impressions": 598752,
+   "clicks": 18852,
+   "landing_page_sessions": 14475,
+   "identified_people": 2329,
+   "high_intent_people": 1138,
+   "registrants": 1506,
+   "confirmed": 1255,
+   "cancelled": 106,
+   "waitlisted": 48,
+   "interested_only": 97,
+   "visitors": 0,
+   "walk_in_visitors": 0,
+   "two_day_visitors": 0,
+   "manual_only_visitors": 0
+  },
+  "campaigns": {
+   "C01": {
+    "spend_inr": 30100,
+    "clicks": 3097,
+    "identified_people": 426,
+    "high_intent_people": 256,
+    "opted_out": 9,
+    "registrants": 312,
+    "confirmed": 271,
+    "visitors": 0
+   },
+   "C02": {
+    "spend_inr": 67200,
+    "clicks": 5460,
+    "identified_people": 785,
+    "high_intent_people": 199,
+    "opted_out": 74,
+    "registrants": 541,
+    "confirmed": 447,
+    "visitors": 0
+   },
+   "C03": {
+    "spend_inr": 42700,
+    "clicks": 2779,
+    "identified_people": 298,
+    "high_intent_people": 109,
+    "opted_out": 23,
+    "registrants": 174,
+    "confirmed": 133,
+    "visitors": 0
+   },
+   "C04": {
+    "spend_inr": 17325,
+    "clicks": 3284,
+    "identified_people": 247,
+    "high_intent_people": 190,
+    "opted_out": 4,
+    "registrants": 127,
+    "confirmed": 96,
+    "visitors": 0
+   },
+   "C05": {
+    "spend_inr": 13650,
+    "clicks": 1457,
+    "identified_people": 207,
+    "high_intent_people": 134,
+    "opted_out": 7,
+    "registrants": 94,
+    "confirmed": 84,
+    "visitors": 0
+   },
+   "C06": {
+    "spend_inr": 9800,
+    "clicks": 1545,
+    "identified_people": 215,
+    "high_intent_people": 159,
+    "opted_out": 7,
+    "registrants": 166,
+    "confirmed": 145,
+    "visitors": 0
+   },
+   "C07": {
+    "spend_inr": 8800,
+    "clicks": 1230,
+    "identified_people": 151,
+    "high_intent_people": 91,
+    "opted_out": 5,
+    "registrants": 92,
+    "confirmed": 79,
+    "visitors": 0
+   },
+   "UNATTRIBUTED": {
+    "identified_people": 0,
+    "visitors": 0
+   }
+  }
+ },
+ "2025-03-15": {
+  "target_version": "Attendee revised plan",
+  "visitor_goal": 2200,
+  "budget": 300000,
+  "totals": {
+   "spend_inr": 189575,
+   "impressions": 614245,
+   "clicks": 19319,
+   "landing_page_sessions": 14837,
+   "identified_people": 2393,
+   "high_intent_people": 1176,
+   "registrants": 1562,
+   "confirmed": 1279,
+   "cancelled": 107,
+   "waitlisted": 48,
+   "interested_only": 128,
+   "visitors": 0,
+   "walk_in_visitors": 0,
+   "two_day_visitors": 0,
+   "manual_only_visitors": 0
+  },
+  "campaigns": {
+   "C01": {
+    "spend_inr": 30100,
+    "clicks": 3155,
+    "identified_people": 434,
+    "high_intent_people": 261,
+    "opted_out": 9,
+    "registrants": 318,
+    "confirmed": 277,
+    "visitors": 0
+   },
+   "C02": {
+    "spend_inr": 67200,
+    "clicks": 5496,
+    "identified_people": 798,
+    "high_intent_people": 199,
+    "opted_out": 76,
+    "registrants": 553,
+    "confirmed": 451,
+    "visitors": 0
+   },
+   "C03": {
+    "spend_inr": 42700,
+    "clicks": 2874,
+    "identified_people": 310,
+    "high_intent_people": 114,
+    "opted_out": 24,
+    "registrants": 180,
+    "confirmed": 136,
+    "visitors": 0
+   },
+   "C04": {
+    "spend_inr": 17325,
+    "clicks": 3419,
+    "identified_people": 260,
+    "high_intent_people": 205,
+    "opted_out": 4,
+    "registrants": 141,
+    "confirmed": 101,
+    "visitors": 0
+   },
+   "C05": {
+    "spend_inr": 13650,
+    "clicks": 1526,
+    "identified_people": 214,
+    "high_intent_people": 141,
+    "opted_out": 7,
+    "registrants": 106,
+    "confirmed": 85,
+    "visitors": 0
+   },
+   "C06": {
+    "spend_inr": 9800,
+    "clicks": 1572,
+    "identified_people": 217,
+    "high_intent_people": 161,
+    "opted_out": 8,
+    "registrants": 169,
+    "confirmed": 147,
+    "visitors": 0
+   },
+   "C07": {
+    "spend_inr": 8800,
+    "clicks": 1277,
+    "identified_people": 160,
+    "high_intent_people": 95,
+    "opted_out": 5,
+    "registrants": 95,
+    "confirmed": 82,
+    "visitors": 0
+   },
+   "UNATTRIBUTED": {
+    "identified_people": 0,
+    "visitors": 0
+   }
+  }
+ },
+ "2025-03-31": {
+  "target_version": "Attendee revised plan",
+  "visitor_goal": 2200,
+  "budget": 300000,
+  "totals": {
+   "spend_inr": 248150,
+   "impressions": 860000,
+   "clicks": 26812,
+   "landing_page_sessions": 20570,
+   "identified_people": 3320,
+   "high_intent_people": 1742,
+   "registrants": 2337,
+   "confirmed": 1962,
+   "cancelled": 154,
+   "waitlisted": 71,
+   "interested_only": 150,
+   "visitors": 0,
+   "walk_in_visitors": 0,
+   "two_day_visitors": 0,
+   "manual_only_visitors": 0
+  },
+  "campaigns": {
+   "C01": {
+    "spend_inr": 38700,
+    "clicks": 4159,
+    "identified_people": 570,
+    "high_intent_people": 355,
+    "opted_out": 15,
+    "registrants": 454,
+    "confirmed": 396,
+    "visitors": 0
+   },
+   "C02": {
+    "spend_inr": 86400,
+    "clicks": 6283,
+    "identified_people": 932,
+    "high_intent_people": 235,
+    "opted_out": 97,
+    "registrants": 636,
+    "confirmed": 528,
+    "visitors": 0
+   },
+   "C03": {
+    "spend_inr": 54900,
+    "clicks": 4290,
+    "identified_people": 462,
+    "high_intent_people": 164,
+    "opted_out": 38,
+    "registrants": 282,
+    "confirmed": 219,
+    "visitors": 0
+   },
+   "C04": {
+    "spend_inr": 25200,
+    "clicks": 5413,
+    "identified_people": 465,
+    "high_intent_people": 377,
+    "opted_out": 12,
+    "registrants": 329,
+    "confirmed": 281,
+    "visitors": 0
+   },
+   "C05": {
+    "spend_inr": 17550,
+    "clicks": 2675,
+    "identified_people": 374,
+    "high_intent_people": 262,
+    "opted_out": 11,
+    "registrants": 256,
+    "confirmed": 210,
+    "visitors": 0
+   },
+   "C06": {
+    "spend_inr": 12600,
+    "clicks": 2042,
+    "identified_people": 275,
+    "high_intent_people": 205,
+    "opted_out": 10,
+    "registrants": 217,
+    "confirmed": 186,
+    "visitors": 0
+   },
+   "C07": {
+    "spend_inr": 12800,
+    "clicks": 1950,
+    "identified_people": 242,
+    "high_intent_people": 144,
+    "opted_out": 9,
+    "registrants": 163,
+    "confirmed": 142,
+    "visitors": 0
+   },
+   "UNATTRIBUTED": {
+    "identified_people": 0,
+    "visitors": 0
+   }
+  }
+ },
+ "2025-04-11": {
+  "target_version": "Attendee revised plan",
+  "visitor_goal": 2200,
+  "budget": 300000,
+  "totals": {
+   "spend_inr": 276500,
+   "impressions": 1029015,
+   "clicks": 32070,
+   "landing_page_sessions": 24645,
+   "identified_people": 3500,
+   "high_intent_people": 1886,
+   "registrants": 2800,
+   "confirmed": 2500,
+   "cancelled": 183,
+   "waitlisted": 88,
+   "interested_only": 29,
+   "visitors": 0,
+   "walk_in_visitors": 0,
+   "two_day_visitors": 0,
+   "manual_only_visitors": 0
+  },
+  "campaigns": {
+   "C01": {
+    "spend_inr": 42000,
+    "clicks": 4862,
+    "identified_people": 600,
+    "high_intent_people": 380,
+    "opted_out": 18,
+    "registrants": 520,
+    "confirmed": 480,
+    "visitors": 0
+   },
+   "C02": {
+    "spend_inr": 93000,
+    "clicks": 6867,
+    "identified_people": 960,
+    "high_intent_people": 244,
+    "opted_out": 117,
+    "registrants": 680,
+    "confirmed": 580,
+    "visitors": 0
+   },
+   "C03": {
+    "spend_inr": 61000,
+    "clicks": 5274,
+    "identified_people": 490,
+    "high_intent_people": 174,
+    "opted_out": 43,
+    "registrants": 350,
+    "confirmed": 290,
+    "visitors": 0
+   },
+   "C04": {
+    "spend_inr": 31000,
+    "clicks": 6736,
+    "identified_people": 500,
+    "high_intent_people": 420,
+    "opted_out": 16,
+    "registrants": 450,
+    "confirmed": 420,
+    "visitors": 0
+   },
+   "C05": {
+    "spend_inr": 19500,
+    "clicks": 3453,
+    "identified_people": 410,
+    "high_intent_people": 295,
+    "opted_out": 14,
+    "registrants": 350,
+    "confirmed": 320,
+    "visitors": 0
+   },
+   "C06": {
+    "spend_inr": 14000,
+    "clicks": 2404,
+    "identified_people": 290,
+    "high_intent_people": 220,
+    "opted_out": 11,
+    "registrants": 250,
+    "confirmed": 225,
+    "visitors": 0
+   },
+   "C07": {
+    "spend_inr": 16000,
+    "clicks": 2474,
+    "identified_people": 250,
+    "high_intent_people": 153,
+    "opted_out": 9,
+    "registrants": 200,
+    "confirmed": 185,
+    "visitors": 0
+   },
+   "UNATTRIBUTED": {
+    "identified_people": 0,
+    "visitors": 0
+   }
+  }
+ },
+ "2025-04-12": {
+  "target_version": "Attendee revised plan",
+  "visitor_goal": 2200,
+  "budget": 300000,
+  "totals": {
+   "spend_inr": 276500,
+   "impressions": 1029015,
+   "clicks": 32070,
+   "landing_page_sessions": 24645,
+   "identified_people": 3580,
+   "high_intent_people": 1886,
+   "registrants": 2800,
+   "confirmed": 2500,
+   "cancelled": 183,
+   "waitlisted": 88,
+   "interested_only": 29,
+   "visitors": 1430,
+   "walk_in_visitors": 80,
+   "two_day_visitors": 0,
+   "manual_only_visitors": 120
+  },
+  "campaigns": {
+   "C01": {
+    "spend_inr": 42000,
+    "clicks": 4862,
+    "identified_people": 600,
+    "high_intent_people": 380,
+    "opted_out": 18,
+    "registrants": 520,
+    "confirmed": 480,
+    "visitors": 267
+   },
+   "C02": {
+    "spend_inr": 93000,
+    "clicks": 6867,
+    "identified_people": 960,
+    "high_intent_people": 244,
+    "opted_out": 117,
+    "registrants": 680,
+    "confirmed": 580,
+    "visitors": 240
+   },
+   "C03": {
+    "spend_inr": 61000,
+    "clicks": 5274,
+    "identified_people": 490,
+    "high_intent_people": 174,
+    "opted_out": 43,
+    "registrants": 350,
+    "confirmed": 290,
+    "visitors": 129
+   },
+   "C04": {
+    "spend_inr": 31000,
+    "clicks": 6736,
+    "identified_people": 500,
+    "high_intent_people": 420,
+    "opted_out": 16,
+    "registrants": 450,
+    "confirmed": 420,
+    "visitors": 266
+   },
+   "C05": {
+    "spend_inr": 19500,
+    "clicks": 3453,
+    "identified_people": 410,
+    "high_intent_people": 295,
+    "opted_out": 14,
+    "registrants": 350,
+    "confirmed": 320,
+    "visitors": 197
+   },
+   "C06": {
+    "spend_inr": 14000,
+    "clicks": 2404,
+    "identified_people": 290,
+    "high_intent_people": 220,
+    "opted_out": 11,
+    "registrants": 250,
+    "confirmed": 225,
+    "visitors": 136
+   },
+   "C07": {
+    "spend_inr": 16000,
+    "clicks": 2474,
+    "identified_people": 250,
+    "high_intent_people": 153,
+    "opted_out": 10,
+    "registrants": 200,
+    "confirmed": 185,
+    "visitors": 115
+   },
+   "UNATTRIBUTED": {
+    "identified_people": 80,
+    "visitors": 80
+   }
+  }
+ },
+ "2025-04-13": {
+  "target_version": "Attendee revised plan",
+  "visitor_goal": 2200,
+  "budget": 300000,
+  "totals": {
+   "spend_inr": 276500,
+   "impressions": 1029015,
+   "clicks": 32070,
+   "landing_page_sessions": 24645,
+   "identified_people": 3625,
+   "high_intent_people": 1886,
+   "registrants": 2800,
+   "confirmed": 2500,
+   "cancelled": 183,
+   "waitlisted": 88,
+   "interested_only": 29,
+   "visitors": 2050,
+   "walk_in_visitors": 125,
+   "two_day_visitors": 725,
+   "manual_only_visitors": 165
+  },
+  "campaigns": {
+   "C01": {
+    "spend_inr": 42000,
+    "clicks": 4862,
+    "identified_people": 600,
+    "high_intent_people": 380,
+    "opted_out": 18,
+    "registrants": 520,
+    "confirmed": 480,
+    "visitors": 390
+   },
+   "C02": {
+    "spend_inr": 93000,
+    "clicks": 6867,
+    "identified_people": 960,
+    "high_intent_people": 244,
+    "opted_out": 117,
+    "registrants": 680,
+    "confirmed": 580,
+    "visitors": 340
+   },
+   "C03": {
+    "spend_inr": 61000,
+    "clicks": 5274,
+    "identified_people": 490,
+    "high_intent_people": 174,
+    "opted_out": 43,
+    "registrants": 350,
+    "confirmed": 290,
+    "visitors": 175
+   },
+   "C04": {
+    "spend_inr": 31000,
+    "clicks": 6736,
+    "identified_people": 500,
+    "high_intent_people": 420,
+    "opted_out": 16,
+    "registrants": 450,
+    "confirmed": 420,
+    "visitors": 385
+   },
+   "C05": {
+    "spend_inr": 19500,
+    "clicks": 3453,
+    "identified_people": 410,
+    "high_intent_people": 295,
+    "opted_out": 14,
+    "registrants": 350,
+    "confirmed": 320,
+    "visitors": 275
+   },
+   "C06": {
+    "spend_inr": 14000,
+    "clicks": 2404,
+    "identified_people": 290,
+    "high_intent_people": 220,
+    "opted_out": 11,
+    "registrants": 250,
+    "confirmed": 225,
+    "visitors": 195
+   },
+   "C07": {
+    "spend_inr": 16000,
+    "clicks": 2474,
+    "identified_people": 250,
+    "high_intent_people": 153,
+    "opted_out": 10,
+    "registrants": 200,
+    "confirmed": 185,
+    "visitors": 165
+   },
+   "UNATTRIBUTED": {
+    "identified_people": 125,
+    "visitors": 125
+   }
+  }
+ },
+ "2025-04-17": {
+  "target_version": "Attendee revised plan",
+  "visitor_goal": 2200,
+  "budget": 300000,
+  "totals": {
+   "spend_inr": 274500,
+   "impressions": 1029015,
+   "clicks": 32070,
+   "landing_page_sessions": 24645,
+   "identified_people": 3625,
+   "high_intent_people": 1886,
+   "registrants": 2800,
+   "confirmed": 2500,
+   "cancelled": 183,
+   "waitlisted": 88,
+   "interested_only": 29,
+   "visitors": 2050,
+   "walk_in_visitors": 125,
+   "two_day_visitors": 725,
+   "manual_only_visitors": 165
+  },
+  "campaigns": {
+   "C01": {
+    "spend_inr": 42000,
+    "clicks": 4862,
+    "identified_people": 600,
+    "high_intent_people": 380,
+    "opted_out": 18,
+    "registrants": 520,
+    "confirmed": 480,
+    "visitors": 390
+   },
+   "C02": {
+    "spend_inr": 93000,
+    "clicks": 6867,
+    "identified_people": 960,
+    "high_intent_people": 244,
+    "opted_out": 117,
+    "registrants": 680,
+    "confirmed": 580,
+    "visitors": 340
+   },
+   "C03": {
+    "spend_inr": 59000,
+    "clicks": 5274,
+    "identified_people": 490,
+    "high_intent_people": 174,
+    "opted_out": 43,
+    "registrants": 350,
+    "confirmed": 290,
+    "visitors": 175
+   },
+   "C04": {
+    "spend_inr": 31000,
+    "clicks": 6736,
+    "identified_people": 500,
+    "high_intent_people": 420,
+    "opted_out": 16,
+    "registrants": 450,
+    "confirmed": 420,
+    "visitors": 385
+   },
+   "C05": {
+    "spend_inr": 19500,
+    "clicks": 3453,
+    "identified_people": 410,
+    "high_intent_people": 295,
+    "opted_out": 14,
+    "registrants": 350,
+    "confirmed": 320,
+    "visitors": 275
+   },
+   "C06": {
+    "spend_inr": 14000,
+    "clicks": 2404,
+    "identified_people": 290,
+    "high_intent_people": 220,
+    "opted_out": 11,
+    "registrants": 250,
+    "confirmed": 225,
+    "visitors": 195
+   },
+   "C07": {
+    "spend_inr": 16000,
+    "clicks": 2474,
+    "identified_people": 250,
+    "high_intent_people": 153,
+    "opted_out": 10,
+    "registrants": 200,
+    "confirmed": 185,
+    "visitors": 165
+   },
+   "UNATTRIBUTED": {
+    "identified_people": 125,
+    "visitors": 125
+   }
+  }
+ },
+ "2025-04-20": {
+  "target_version": "Attendee revised plan",
+  "visitor_goal": 2200,
+  "budget": 300000,
+  "totals": {
+   "spend_inr": 274000,
+   "impressions": 1029015,
+   "clicks": 32070,
+   "landing_page_sessions": 24645,
+   "identified_people": 3625,
+   "high_intent_people": 1886,
+   "registrants": 2800,
+   "confirmed": 2500,
+   "cancelled": 183,
+   "waitlisted": 88,
+   "interested_only": 29,
+   "visitors": 2050,
+   "walk_in_visitors": 125,
+   "two_day_visitors": 725,
+   "manual_only_visitors": 165
+  },
+  "campaigns": {
+   "C01": {
+    "spend_inr": 42000,
+    "clicks": 4862,
+    "identified_people": 600,
+    "high_intent_people": 380,
+    "opted_out": 18,
+    "registrants": 520,
+    "confirmed": 480,
+    "visitors": 390
+   },
+   "C02": {
+    "spend_inr": 93000,
+    "clicks": 6867,
+    "identified_people": 960,
+    "high_intent_people": 244,
+    "opted_out": 117,
+    "registrants": 680,
+    "confirmed": 580,
+    "visitors": 340
+   },
+   "C03": {
+    "spend_inr": 59000,
+    "clicks": 5274,
+    "identified_people": 490,
+    "high_intent_people": 174,
+    "opted_out": 43,
+    "registrants": 350,
+    "confirmed": 290,
+    "visitors": 175
+   },
+   "C04": {
+    "spend_inr": 31000,
+    "clicks": 6736,
+    "identified_people": 500,
+    "high_intent_people": 420,
+    "opted_out": 16,
+    "registrants": 450,
+    "confirmed": 420,
+    "visitors": 385
+   },
+   "C05": {
+    "spend_inr": 19000,
+    "clicks": 3453,
+    "identified_people": 410,
+    "high_intent_people": 295,
+    "opted_out": 14,
+    "registrants": 350,
+    "confirmed": 320,
+    "visitors": 275
+   },
+   "C06": {
+    "spend_inr": 14000,
+    "clicks": 2404,
+    "identified_people": 290,
+    "high_intent_people": 220,
+    "opted_out": 11,
+    "registrants": 250,
+    "confirmed": 225,
+    "visitors": 195
+   },
+   "C07": {
+    "spend_inr": 16000,
+    "clicks": 2474,
+    "identified_people": 250,
+    "high_intent_people": 153,
+    "opted_out": 10,
+    "registrants": 200,
+    "confirmed": 185,
+    "visitors": 165
+   },
+   "UNATTRIBUTED": {
+    "identified_people": 125,
+    "visitors": 125
+   }
+  }
+ }
+}

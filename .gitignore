@@ -1,0 +1,25 @@
+# secrets & personal
+keys.md
+.env
+.env.*
+!.env.example
+CV_*.pdf
+RISA Labs Growth APM Assignment.pdf
+
+# node / next
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# python
+__pycache__/
+.venv/
+*.pyc
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
