@@ -3,7 +3,7 @@
 python -I - "$1" "${2:-}" "${3:-2025-04-20}" <<'PY'
 import json, sys, urllib.request, time
 msg, tid, asof = sys.argv[1], sys.argv[2] or None, sys.argv[3]
-req = urllib.request.Request("http://localhost:3100/api/copilot", data=json.dumps({"message": msg, "threadId": tid, "asOf": asof, "page": "/"}).encode(), headers={"content-type": "application/json"})
+req = urllib.request.Request("" + __import__("os").environ.get("BASE_URL","http://localhost:3100") + "/api/copilot", data=json.dumps({"message": msg, "threadId": tid, "asOf": asof, "page": "/"}).encode(), headers={"content-type": "application/json"})
 t0 = time.time()
 with urllib.request.urlopen(req, timeout=300) as r:
     for line in r:

@@ -1,73 +1,278 @@
-<!doctype html><html><head><meta charset="utf-8"><style>
-@page{size:1600px 900px;margin:0}body{margin:0;font-family:Segoe UI,system-ui,sans-serif;color:#191919}
-.s{width:1600px;height:900px;box-sizing:border-box;padding:42px 56px;page-break-after:always;position:relative}
-h1{font-size:34px;margin:0 0 4px}h2{font-size:17px;margin:0 0 6px;color:#2370cd}.sub{color:#555;font-size:15px;margin-bottom:16px}
-.g{display:grid;gap:16px}.c{border:1px solid #ddd;border-radius:10px;padding:12px 14px;font-size:13.5px;line-height:1.4}
-table{border-collapse:collapse;width:100%;font-size:12.5px}td,th{border-bottom:1px solid #e5e5e5;padding:4px 6px;text-align:left}th{background:#f3f6fa}
-.big{font-size:40px;font-weight:700}.k{color:#666;font-size:12px}.f{position:absolute;bottom:18px;left:56px;right:56px;font-size:11px;color:#777}
-.tag{display:inline-block;background:#e8f1fc;color:#2370cd;border-radius:4px;padding:0 5px;font-size:11px;font-weight:600}
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CampusFest Hyderabad — Growth Strategy (Challenge A)</title>
+<style>
+@page { size: 1600px 900px; margin: 0 }
+* { box-sizing: border-box }
+body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; color: #17181a; -webkit-print-color-adjust: exact; print-color-adjust: exact }
+.s { width: 1600px; height: 900px; padding: 30px 44px 0; page-break-after: always; position: relative; overflow: hidden; background: #fff }
+.top { display: flex; align-items: baseline; gap: 14px }
+.num { font-size: 13px; font-weight: 700; color: #fff; background: #2370cd; border-radius: 6px; padding: 3px 9px; letter-spacing: .4px }
+h1 { font-size: 31px; margin: 0; letter-spacing: -.4px }
+.sub { color: #50555c; font-size: 15px; margin: 6px 0 14px; line-height: 1.4 }
+.sub b { color: #17181a }
+.row { display: grid; gap: 14px }
+.card { border: 1px solid #e2e5ea; border-radius: 12px; padding: 13px 15px; font-size: 13.6px; line-height: 1.42; background: #fff }
+.card.tint { background: #f6f9fd; border-color: #dbe7f6 }
+h2 { font-size: 14.5px; margin: 0 0 7px; color: #1b5fb0; text-transform: uppercase; letter-spacing: .5px }
+h3 { font-size: 14px; margin: 8px 0 4px }
+ul { margin: 0; padding-left: 17px } li { margin: 2px 0 }
+table { border-collapse: collapse; width: 100% }
+th { background: #eef3fa; font-size: 11.5px; text-transform: uppercase; letter-spacing: .4px; color: #3b4450; text-align: left; padding: 6px 7px }
+td { border-bottom: 1px solid #edf0f3; padding: 6px 7px; vertical-align: top; font-size: 13px }
+tr.tot td { background: #f6f9fd; font-weight: 700; border-bottom: 0 }
+tr.str td { background: #eaf6ee; font-weight: 700 }
+.r { text-align: right; font-variant-numeric: tabular-nums }
+.fact { display: inline-block; font-size: 10px; font-weight: 700; color: #0b6b2a; background: #e3f5e8; border-radius: 4px; padding: 0 5px; vertical-align: 1px }
+.asm { display: inline-block; font-size: 10px; font-weight: 700; color: #8a5a00; background: #fff1d6; border-radius: 4px; padding: 0 5px; vertical-align: 1px }
+.src { display: inline-block; font-size: 10px; font-weight: 700; color: #1b5fb0; background: #e6effb; border-radius: 4px; padding: 0 5px; vertical-align: 1px }
+.bet { display: inline-block; font-size: 10.5px; font-weight: 700; border-radius: 4px; padding: 1px 6px; white-space: nowrap }
+.dd { background: #dff3e5; color: #0b6b2a } .ts { background: #e3edfb; color: #1b5fb0 } .sm { background: #fdf0dc; color: #8a5a00 }
+.big { font-size: 30px; font-weight: 800; letter-spacing: -.5px }
+.muted { color: #636a73 } .small { font-size: 12px }
+.foot { position: absolute; left: 44px; right: 44px; bottom: 12px; font-size: 10.5px; color: #7a818a; display: flex; justify-content: space-between; gap: 20px }
+.kpi { display: flex; flex-direction: column; gap: 2px }
+.chip { display: inline-flex; align-items: center; gap: 4px; font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 4px }
+.v-scale { background: #dff3e5; color: #0b6b2a } .v-stop { background: #fde3e3; color: #a3191b } .v-fix { background: #fdf0dc; color: #8a5a00 } .v-learn { background: #e6effb; color: #1b5fb0 }
+.grid-v td { padding: 3px 4px; text-align: center; font-size: 11px }
+.grid-v td:first-child { text-align: left; font-weight: 600; white-space: nowrap }
 </style></head><body>
 
+<!-- ============================ SLIDE 1 ============================ -->
 <div class="s">
-<h1>How high can we aim? 3,000 base · 6,450 stretch verified visitors</h1>
-<div class="sub">Challenge A — Attendee Growth · CampusFest, <b>Hyderabad</b> (6–7 Mar 2027) · <b>Villuri Venkata Lakshman Shanmukh</b> (IIT Kharagpur) · baseline = 2025 dataset: 2,050 verified external visitors vs 2,200 goal, ₹2.74L spent (₹134/visitor)</div>
-<div class="g" style="grid-template-columns:1fr 1.35fr 1fr">
-<div class="c"><h2>Why Hyderabad</h2>• Hyderabad district #3 in India by colleges (491) + Rangareddi #6 (349) — AISHE 2021-22 → ~6 lakh students (840 × 709 avg enrolment)<br>• 107 engineering colleges in Hyd/Rangareddy/Medchal (~2.7L engineering students) — dense campuses favour our best channel (peers)<br>• Telangana GER 40% vs 28.4% India<br>• Metro 69 km / 57 stations; risk = outskirts clusters → shuttles<br>• Telugu-speaking organiser with Sri Chaitanya/FIITJEE alumni network → fast campus-captain seeding<br>• Benchmark: Elan & nVision (IITH) ~10k footfall → our stretch is credible<br><br>
-<h2>Audience priority (from 2025 data)</h2>Peer channels: ₹69–108/visitor, 75–86% show. Paid Social ₹274, Creators ₹337, 50% show → deprioritised.</div>
-<div class="c"><h2>Funnel model (analysis/growth_model.py)</h2>
-<table><tr><th>Channel / bet</th><th>Registrants</th><th>Show</th><th>Visitors</th><th>Spend</th></tr>
-<tr><td>I1 Campus Captains (30 colleges × 2,500 × 2.4%)</td><td>1,800</td><td>80%</td><td>1,438</td><td>₹1.34L</td></tr>
-<tr><td>I2 Squad Pass referrals (k=0.18)</td><td>485</td><td>79%</td><td>381</td><td>₹27K</td></tr>
-<tr><td>I3 Compete-to-Come (25 × 20)</td><td>500</td><td>82.5%</td><td>412</td><td>₹38K</td></tr>
-<tr><td>I4 Show-Up Engine (+4 pts)</td><td>—</td><td>—</td><td>137</td><td>₹20K</td></tr>
-<tr><td>I5 Paid retargeting (capped)</td><td>333</td><td>60%</td><td>200</td><td>₹40K</td></tr>
-<tr><td>Organic + creator pilot</td><td>313</td><td>—</td><td>228</td><td>₹25K</td></tr>
-<tr><td>Walk-ins (6.1%, 2025 fact)</td><td>—</td><td>—</td><td>182</td><td>—</td></tr>
-<tr><th>BASE (₹3L budget)</th><th>3,432</th><th>81.5%</th><th>2,978</th><th>₹2.83L · ₹95/visitor</th></tr>
-<tr><th>STRETCH (50 colleges, 3%, k=0.25)</th><th>7,071</th><th>85.7%</th><th>6,451</th><th>₹4.76L · ₹74/visitor</th></tr></table>
-<div class="k" style="margin-top:6px">Reach → identified → registrants → visitors: base 75k students on partner campuses → 4,400 identified → 3,432 reg → 2,978 visitors. Show rates are 2025 facts per channel; colleges, penetration & k are assumptions.</div></div>
-<div class="c"><h2>Why believe the number</h2>• <b>Reallocation alone works on 2025 data:</b> rules would have stopped Paid Social (23 Feb) & Creators (2 Mar); redeploying ₹89K at peer cost → 2,460–2,800 visitors (vs 2,050)<br>• Show rates & costs per channel are observed, not guessed<br>• Biggest lever (sensitivity ±20%): partner-college penetration ±820 visitors → tested first<br><br>
-<h2>Constraints</h2>• Venue 5,000/day; 35% attend both days → ceiling ~7,400 unique<br>• Stretch day-1 ≈ 4,500 people; peak 1,260 admissions/h → 8 scan lanes (2,000/h)<br>• Stretch needs +₹1.9L, released only if week-6 gates are met (sponsor co-marketing)</div>
-</div>
-<div class="f">Sources: AISHE 2021-22 (Siasat; Telangana Today), TG engineering seats (Deccan Chronicle), Hyderabad Metro (Wikipedia/L&T), Elan footfall (Youth Inc), free-event no-show ~28% (PheedLoop). Facts vs assumptions are tagged in the README and the app.</div>
+  <div class="top"><span class="num">1 / 3</span><h1>How high can we aim? &nbsp;<span style="color:#1b5fb0">2,978 visitors (base)</span> &nbsp;·&nbsp; <span style="color:#0b8a3a">6,451 (stretch)</span></h1></div>
+  <div class="sub"><b>Villuri Venkata Lakshman Shanmukh</b> · IIT Kharagpur &nbsp;|&nbsp; Challenge A — maximise <b>verified external visitors</b> &nbsp;|&nbsp; CampusFest <b>Hyderabad</b>, Sat–Sun 6–7 Mar 2027, 12-week campaign from 7 Dec 2026 &nbsp;|&nbsp; Evidence base: CampusFest 2025 data — <b>2,050 visitors vs 2,200 goal on ₹2.74L (₹134/visitor)</b></div>
+
+  <div class="row" style="grid-template-columns: 350px 1fr 420px">
+    <!-- col 1 -->
+    <div class="row" style="gap:10px; font-size:12.8px">
+      <div class="card">
+        <h2>Why Hyderabad</h2>
+        <ul>
+          <li><b>Dense campuses:</b> Hyderabad district #3 in India by colleges (491), Rangareddi #6 (349) <span class="src">AISHE 21-22</span> → ≈6 lakh students</li>
+          <li><b>107 engineering colleges</b> in Hyderabad / Rangareddy / Medchal ≈ 2.7L students <span class="src">TG seats 25-26</span> — peer channels need dense campuses</li>
+          <li><b>High participation:</b> Telangana GER 40% vs 28.4% India <span class="src">AISHE</span></li>
+          <li><b>Reachable:</b> Metro 69 km / 57 stations; risk = outer clusters (Ghatkesar, Medchal) → shuttles</li>
+          <li><b>Unfair advantage:</b> Telugu-speaking organiser with a Sri Chaitanya / FIITJEE alumni network across these colleges → fast captain seeding</li>
+          <li><b>Proof of demand:</b> IIT-H Elan &amp; nVision draws 10k+ <span class="src">press</span> — our stretch sits below it</li>
+        </ul>
+      </div>
+      <div class="card tint">
+        <h2>Who we target — 2025 facts <span class="fact">FACT</span></h2>
+        <table>
+          <tr><th>Audience / channel</th><th class="r">₹/visitor</th><th class="r">Show</th></tr>
+          <tr><td>Friends of registrants (referrals)</td><td class="r">₹69</td><td class="r">79%</td></tr>
+          <tr><td>Partner-college students</td><td class="r">₹81</td><td class="r">86%</td></tr>
+          <tr><td>Ambassador-reached peers</td><td class="r">₹108</td><td class="r">75%</td></tr>
+          <tr><td>Clubs / communities</td><td class="r">₹97</td><td class="r">83%</td></tr>
+          <tr style="color:#a3191b"><td>Paid-social cold audiences</td><td class="r">₹274</td><td class="r">50%</td></tr>
+          <tr style="color:#a3191b"><td>Creator followers</td><td class="r">₹337</td><td class="r">50%</td></tr>
+        </table>
+        
+      </div>
+    </div>
+
+    <!-- col 2 -->
+    <div class="card">
+      <h2>Funnel model — reach → registrations → verified visitors</h2>
+      <table>
+        <tr><th>Bet / channel</th><th>Driver</th><th class="r">Registrants</th><th class="r">Show rate</th><th class="r">Visitors</th><th class="r">Spend</th><th class="r">₹/visitor</th></tr>
+        <tr><td><b>I1 Campus Captains</b></td><td>30 colleges × 2,500 students × 2.4% <span class="asm">ASSUMED</span></td><td class="r">1,800</td><td class="r">80% <span class="fact">2025</span></td><td class="r">1,438</td><td class="r">₹1.34L</td><td class="r">₹93</td></tr>
+        <tr><td><b>I2 Squad Pass</b></td><td>k = 0.18 referred per primary reg <span class="asm">2025 k = 0.16</span></td><td class="r">485</td><td class="r">79% <span class="fact">2025</span></td><td class="r">381</td><td class="r">₹27K</td><td class="r">₹70</td></tr>
+        <tr><td><b>I3 Compete-to-Come</b></td><td>25 competitions × 20 entrants <span class="asm">ASSUMED</span></td><td class="r">500</td><td class="r">82.5% <span class="fact">2025</span></td><td class="r">412</td><td class="r">₹38K</td><td class="r">₹91</td></tr>
+        <tr><td><b>I4 Show-Up Engine</b></td><td>+4 pts reg → visit (4.2% were stuck at gate) <span class="fact">2025</span></td><td class="r">—</td><td class="r">+4 pts</td><td class="r">137</td><td class="r">₹20K</td><td class="r">₹146</td></tr>
+        <tr><td><b>I5 Paid retargeting</b></td><td>₹40K cap at ₹120/reg <span class="asm">2025 ₹137</span></td><td class="r">333</td><td class="r">60% <span class="asm">+10 pts</span></td><td class="r">200</td><td class="r">₹40K</td><td class="r">₹200</td></tr>
+        <tr><td>Organic + creator pilot</td><td>organic = 8% of other regs <span class="fact">2025 9.8%</span></td><td class="r">313</td><td class="r">~73%</td><td class="r">228</td><td class="r">₹25K</td><td class="r">₹110</td></tr>
+        <tr><td>Walk-ins</td><td>6.1% of visitors <span class="fact">2025</span></td><td class="r">—</td><td class="r">—</td><td class="r">182</td><td class="r">—</td><td class="r">—</td></tr>
+        <tr class="tot"><td>BASE (₹3L budget)</td><td>75K students reached → 4,399 identified (78% register)</td><td class="r">3,432</td><td class="r">81.5%</td><td class="r">2,978</td><td class="r">₹2.83L</td><td class="r">₹95</td></tr>
+        <tr class="str"><td>STRETCH</td><td>50 colleges @ 3%, 40 competitions, k = 0.25, +7 pts</td><td class="r">7,071</td><td class="r">85.7%</td><td class="r">6,451</td><td class="r">₹4.76L</td><td class="r">₹74</td></tr>
+      </table>
+      <div class="row" style="grid-template-columns: 1fr 1fr; margin-top:10px">
+        <div>
+          <h3>Acquisition cost &amp; capacity constraints</h3>
+          <ul class="small">
+            <li>Captains: ₹1.5K per college + ₹1K per captain + ₹20 per verified visitor → ₹74/registrant (2025: ₹75) <span class="asm">ASSUMED</span></li>
+            <li>Venue 5,000/day, 35% attend both days <span class="fact">2025</span> → ceiling ≈ <b>7,400 unique</b></li>
+            <li>Stretch day-1 ≈ 4,500 people; peak ≈ 1,260 admissions/h (2025 peak 400/h at 18:00) → 8 scan lanes (2,000/h)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Sensitivity (base, each driver ±20%)</h3>
+          <svg width="100%" height="112" viewBox="0 0 340 112" font-size="11.5" font-family="Segoe UI">
+            <line x1="200" y1="2" x2="200" y2="96" stroke="#17181a" stroke-width="1"/>
+            <text x="0" y="15">Campus penetration</text><rect x="152" y="5" width="48" height="13" fill="#ec4647" rx="2"/><rect x="200" y="5" width="48" height="13" fill="#0aac23" rx="2"/><text x="252" y="15">2,570–3,387</text>
+            <text x="0" y="37">No. of colleges</text><rect x="152" y="27" width="48" height="13" fill="#ec4647" rx="2"/><rect x="200" y="27" width="48" height="13" fill="#0aac23" rx="2"/><text x="252" y="37">2,570–3,387</text>
+            <text x="0" y="59">Peer show rate</text><rect x="182" y="49" width="18" height="13" fill="#ec4647" rx="2"/><rect x="200" y="49" width="18" height="13" fill="#0aac23" rx="2"/><text x="222" y="59">2,672–3,285</text>
+            <text x="0" y="81">Competitions run</text><rect x="193" y="71" width="7" height="13" fill="#ec4647" rx="2"/><rect x="200" y="71" width="7" height="13" fill="#0aac23" rx="2"/><text x="211" y="81">2,862–3,095</text>
+            <text x="200" y="108" text-anchor="middle" fill="#636a73" font-size="10.5">base 2,978 (red = −20%, green = +20%)</text>
+          </svg>
+          <div class="small muted">→ The number hinges on campus penetration, so that is what the week-3 pilot tests first.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- col 3 -->
+    <div class="row" style="gap:12px">
+      <div class="card">
+        <h2>The ambition ladder</h2>
+        <svg width="100%" height="232" viewBox="0 0 390 232" font-family="Segoe UI" font-size="12">
+          <g fill="#17181a">
+            <text x="0" y="17">2025 actual</text><rect x="128" y="5" width="69" height="17" rx="3" fill="#a3a3a3"/><text x="203" y="18" font-weight="700">2,050</text>
+            <text x="0" y="47">2025 goal</text><rect x="128" y="35" width="74" height="17" rx="3" fill="#c7c7c7"/><text x="208" y="48">2,200</text>
+            <text x="0" y="77">2025 + our rules</text><rect x="128" y="65" width="82" height="17" rx="3" fill="#84b9f3"/><rect x="210" y="65" width="12" height="17" fill="#cfe3fb"/><text x="228" y="78">2,460–2,810</text>
+            <text x="0" y="107" font-weight="700">Base 2027</text><rect x="128" y="95" width="100" height="17" rx="3" fill="#2370cd"/><text x="234" y="108" font-weight="700">2,978</text>
+            <text x="0" y="137" font-weight="700">Stretch 2027</text><rect x="128" y="125" width="216" height="17" rx="3" fill="#0aac23"/><text x="300" y="138" font-weight="700" fill="#fff">6,451</text>
+            <text x="0" y="167">Venue ceiling</text><rect x="128" y="155" width="248" height="17" rx="3" fill="none" stroke="#17181a" stroke-dasharray="4 3"/><text x="326" y="168">~7,400</text>
+          </g>
+          <text x="0" y="198" font-size="11.5" fill="#50555c">Stretch = 3.1× 2025, ≈1% of the city's ≈6 lakh students,</text>
+          <text x="0" y="214" font-size="11.5" fill="#50555c">still below IIT-H's 10k+ fest — ambitious, not fantasy.</text>
+        </svg>
+        <div class="row" style="grid-template-columns:1fr 1fr 1fr; gap:6px; margin-top:6px; text-align:center">
+          <div class="kpi"><span class="muted small">₹/visitor 2025</span><span style="font-size:20px;font-weight:800">₹134</span></div>
+          <div class="kpi"><span class="muted small">Base</span><span style="font-size:20px;font-weight:800;color:#1b5fb0">₹95</span></div>
+          <div class="kpi"><span class="muted small">Stretch</span><span style="font-size:20px;font-weight:800;color:#0b8a3a">₹74</span></div>
+        </div>
+      </div>
+      <div class="card tint">
+        <h2>Why believe the number</h2>
+        <ul>
+          <li><b>Backtested on 2025:</b> our stop rules would have halted Paid Social on 23 Feb and Creators on 2 Mar. Moving the ₹89K spent after those dates → <b>2,460–2,810 visitors</b>, beating 2025's 2,200 goal with the same budget.</li>
+          <li>Every show rate and channel cost is an <b>observed 2025 fact</b>; only volume drivers are assumptions, and each one has a week-3 test.</li>
+          <li>Base is <b>₹95/visitor vs ₹134 in 2025</b> — the gain comes from mix, not a bigger budget.</li>
+          <li>Stretch needs +₹1.9L, <b>released only if the week-6 gate is met</b> (sponsor co-marketing).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Sources: AISHE 2021-22 via Siasat &amp; Telangana Today · Telangana B.Tech seats 2025-26 (Deccan Chronicle) · Engineering-college clusters (Telangana Today) · Hyderabad Metro (L&amp;T / Wikipedia) · Elan &amp; nVision footfall (Youth Inc) · Free-event no-show ≈28% (PheedLoop)</span><span>Model: analysis/growth_model.py · FACT = 2025 dataset · ASSUMED = our planning input</span></div>
 </div>
 
+<!-- ============================ SLIDE 2 ============================ -->
 <div class="s">
-<h1>Where we place our bets — 5 ranked strategies</h1>
-<div class="sub">Framework: <b>confidence-weighted cost per incremental visitor</b> = budget ÷ (expected visitors × confidence), then dependency order. Confidence = how directly 2025 data supports the mechanism.</div>
-<table style="font-size:13px"><tr><th>#</th><th>Bet</th><th>Concept & why it works</th><th>Contribution (base/stretch)</th><th>Budget · owner · timeline</th><th>Test & KPIs</th><th>Score</th></tr>
-<tr><td>1</td><td><b>Campus Captains</b><br><span class="tag">DOUBLE DOWN</span></td><td>Partner-college MOUs + 2 student captains each. 2025 Ambassadors+Colleges = 775 visitors @ ₹94, 80% show</td><td>1,438 / 2,996</td><td>₹1.34L · Meera · wk 1–12 (pilot 5 colleges wk 1–3)</td><td>Reg/college vs pace curve; high-intent share; ₹/high-intent</td><td>₹103 (conf 0.9)</td></tr>
-<tr><td>2</td><td><b>Squad Pass referrals</b><br><span class="tag">DOUBLE DOWN</span></td><td>Squads of 4+ get fast-lane + merch, paid only on verified check-in. Cheapest 2025 channel ₹69, 79% show</td><td>381 / 1,010</td><td>₹27K · Dev · from wk 3 (needs I1 volume)</td><td>Referral k; invite rate; reward ₹/visitor</td><td>₹87 (0.8)</td></tr>
-<tr><td>3</td><td><b>Compete-to-Come</b><br><span class="tag">TEST→SCALE</span></td><td>Inter-college hackathon/band/dance contests via clubs — competitors must turn up (Community 82.5% show)</td><td>412 / 825</td><td>₹38K · Nisha · wk 2–12</td><td>Reg/competition; % from non-partner colleges</td><td>₹152 (0.6)</td></tr>
-<tr><td>4</td><td><b>Show-Up Engine</b><br><span class="tag">TEST</span></td><td>No waitlist dead-ends (117 stuck in 2025, 0 attended), WhatsApp confirm-or-release with 20% holdout, cluster shuttles</td><td>137 / 495</td><td>₹20K · Arjun · wk 8–12</td><td>Reg→visitor; reconfirm lift vs holdout</td><td>₹243 (0.6)</td></tr>
-<tr><td>5</td><td><b>Intent-gated paid retargeting</b><br><span class="tag">SMALL TEST</span></td><td>Retarget only identified-not-registered (700 in 2025) + high-intent lookalikes; ₹15K first tranche</td><td>200 / 200</td><td>₹40K cap · Arjun · wk 4–12</td><td>High-intent share; ₹/high-intent; opt-outs</td><td>₹500 (0.4)</td></tr></table>
-<div class="g" style="grid-template-columns:1fr 1fr;margin-top:16px">
-<div class="c"><h2>Deliberately rejected / deprioritised</h2>• Flat-fee creators — ₹337/visitor, 50% show (only a pay-per-attendee ₹10K pilot)<br>• Email nurture blasts — 69.0% vs 68.7% show (no lift), 117 Paid-Social opt-outs<br>• Broad awareness / OOH — impressions ≠ people, not attributable<br>• Celebrity headliner — outside ₹3L, binary risk, gate crush<br>• Per-person AI no-show model — within a channel intent barely moves show-up (57% vs 62%); show rate is a channel effect</div>
-<div class="c"><h2>Trade-offs, dependencies, overlap</h2>• I2 depends on I1 volume (ranked 2nd despite better score)<br>• I1 and I3 share campuses → track % of entrants from non-partner colleges to avoid double counting<br>• Contributions modelled sequentially (referrals/organic on top of primary regs) — no double counting<br>• Capacity (I4 + venue) is the stretch ceiling, not demand<br>• Budget: base fits ₹3L; stretch's extra ₹1.9L is gated on week-6 results</div>
-</div>
-<div class="f">Villuri Venkata Lakshman Shanmukh · live in the app: Strategy bets page (editable, ranking recalculates) · model: analysis/growth_model.py</div>
+  <div class="top"><span class="num">2 / 3</span><h1>Where we place our bets: double down on peer channels, test cheaply, reject what 2025 disproved</h1></div>
+  <div class="sub">Framework: <b>confidence-weighted cost per incremental visitor</b> = budget ÷ (expected visitors × confidence), then dependency order. Confidence = how directly 2025 data supports the mechanism (0.9 observed channel · 0.6 observed channel, new hook · 0.4 unproven).</div>
+
+  <div class="card" style="padding:8px 10px">
+    <table>
+      <tr><th style="width:34px">#</th><th style="width:170px">Bet</th><th>Concept — and why it could work</th><th class="r" style="width:110px">Visitors<br>base / stretch</th><th style="width:150px">Budget · owner</th><th style="width:220px">Timeline (12 weeks, Dec→Mar)</th><th style="width:230px">How we test it · KPIs</th><th class="r" style="width:80px">Score</th></tr>
+      <tr><td><b>1</b></td><td><b>Campus Captains</b><br><span class="bet dd">DOUBLE DOWN</span></td><td>Partner-college MOUs (student council / clubs) with 2 paid student captains each, running desks, group sign-ups and day-of transport. <span class="muted">2025: Ambassadors + College Partnerships = 775 visitors at ₹94, 80% show.</span></td><td class="r"><b>1,438</b> / 2,996</td><td>₹1.34L · Meera (campus)</td>
+        <td><svg width="210" height="26"><rect x="0" y="6" width="210" height="10" rx="3" fill="#eef3fa"/><rect x="0" y="6" width="52" height="10" rx="3" fill="#84b9f3"/><rect x="52" y="6" width="158" height="10" rx="3" fill="#2370cd"/><text x="2" y="25" font-size="10.5" fill="#50555c">pilot 5 colleges → scale to 30</text></svg></td>
+        <td>Week-3 pilot: registrants per college vs plan pace; high-intent share; ₹ per high-intent person</td><td class="r"><b>₹103</b><br><span class="small muted">conf 0.9</span></td></tr>
+      <tr><td><b>2</b></td><td><b>Squad Pass referrals</b><br><span class="bet dd">DOUBLE DOWN</span></td><td>Each registrant gets a squad link; squads of 4+ unlock fast-lane entry and merch. Rewards pay out only on verified check-in, which kills fake sign-ups. <span class="muted">2025: cheapest channel, ₹69, 79% show.</span></td><td class="r"><b>381</b> / 1,010</td><td>₹27K · Dev (referrals)</td>
+        <td><svg width="210" height="26"><rect x="0" y="6" width="210" height="10" rx="3" fill="#eef3fa"/><rect x="35" y="6" width="175" height="10" rx="3" fill="#2370cd"/><text x="37" y="25" font-size="10.5" fill="#50555c">from wk 3 (needs I1 volume)</text></svg></td>
+        <td>A/B the reward on alternate weeks; referral k, invite rate, reward ₹ per visitor</td><td class="r"><b>₹87</b><br><span class="small muted">conf 0.8</span></td></tr>
+      <tr><td><b>3</b></td><td><b>Compete-to-Come</b><br><span class="bet ts">TEST → SCALE</span></td><td>Inter-college hackathon, battle of bands, dance-off, quiz via clubs — teams register together and bring supporters; competitors <i>must</i> attend. <span class="muted">2025 Community Groups: 82.5% show.</span></td><td class="r"><b>412</b> / 825</td><td>₹38K · Nisha (community)</td>
+        <td><svg width="210" height="26"><rect x="0" y="6" width="210" height="10" rx="3" fill="#eef3fa"/><rect x="17" y="6" width="193" height="10" rx="3" fill="#2370cd"/><text x="19" y="25" font-size="10.5" fill="#50555c">10 formats → keep top half at wk 5</text></svg></td>
+        <td>Registrants per format; % of entrants from non-partner colleges (incrementality)</td><td class="r"><b>₹152</b><br><span class="small muted">conf 0.6</span></td></tr>
+      <tr><td><b>4</b></td><td><b>Show-Up Engine</b><br><span class="bet ts">TEST</span></td><td>No waitlist dead-ends (capacity buffer + auto-release), WhatsApp confirm-or-release at T-7 / T-2, shuttles from 3 college clusters. <span class="muted">2025: 117 registrants stuck waitlisted/unconfirmed, none attended.</span></td><td class="r"><b>137</b> / 495</td><td>₹20K · Arjun (ops)</td>
+        <td><svg width="210" height="26"><rect x="0" y="6" width="210" height="10" rx="3" fill="#eef3fa"/><rect x="140" y="6" width="70" height="10" rx="3" fill="#2370cd"/><text x="80" y="25" font-size="10.5" fill="#50555c">wk 9–12 + event days</text></svg></td>
+        <td><b>20% random holdout</b> on reminders (our one person-level causal test); re-confirm rate, reg→visit</td><td class="r"><b>₹243</b><br><span class="small muted">conf 0.6</span></td></tr>
+      <tr><td><b>5</b></td><td><b>Intent-gated paid retargeting</b><br><span class="bet sm">SMALL, CAPPED</span></td><td>Paid only retargets people who showed interest but didn't register (700 in 2025) plus lookalikes of high-intent registrants; auto-paused by the rules. <span class="muted">2025 broad Paid Social: ₹274/visitor.</span></td><td class="r"><b>200</b> / 200</td><td>₹40K cap · Arjun (digital)</td>
+        <td><svg width="210" height="26"><rect x="0" y="6" width="210" height="10" rx="3" fill="#eef3fa"/><rect x="52" y="6" width="158" height="10" rx="3" fill="#f2a600"/><text x="54" y="25" font-size="10.5" fill="#50555c">₹15K first, rest if no flags</text></svg></td>
+        <td>High-intent share, ₹ per high-intent, opt-outs — reviewed at 100 registrants</td><td class="r"><b>₹500</b><br><span class="small muted">conf 0.4</span></td></tr>
+    </table>
+  </div>
+
+  <div class="row" style="grid-template-columns: 430px 1fr 1fr; margin-top:12px">
+    <div class="card">
+      <h2>Prioritisation map</h2>
+      <svg width="100%" height="215" viewBox="0 0 400 215" font-family="Segoe UI" font-size="11">
+        <rect x="40" y="8" width="171" height="75" fill="#eaf6ee"/><text x="206" y="78" text-anchor="end" fill="#0b6b2a" font-weight="700">double down</text>
+        <line x1="40" y1="180" x2="390" y2="180" stroke="#c2c2c2"/><line x1="40" y1="8" x2="40" y2="180" stroke="#c2c2c2"/>
+        <text x="215" y="206" text-anchor="middle" fill="#50555c">₹ per expected visitor (lower = better) →</text>
+        <text x="12" y="100" fill="#50555c" transform="rotate(-90 12 100)" text-anchor="middle">confidence →</text>
+        <text x="40" y="194" fill="#8a8f98">₹50</text><text x="200" y="194" fill="#8a8f98">₹125</text><text x="360" y="194" fill="#8a8f98">₹200</text>
+        <circle cx="132" cy="35" r="27.0" fill="#2370cd" opacity=".85"/><text x="132" y="39" text-anchor="middle" fill="#fff" font-weight="700">I1</text>
+        <circle cx="83" cy="62" r="13.9" fill="#2370cd" opacity=".85"/><text x="83" y="66" text-anchor="middle" fill="#fff" font-weight="700">I2</text>
+        <circle cx="127" cy="116" r="14.5" fill="#257de0" opacity=".85"/><text x="127" y="120" text-anchor="middle" fill="#fff" font-weight="700">I3</text>
+        <circle cx="245" cy="116" r="8.3" fill="#257de0" opacity=".85"/><text x="256.3" y="120" fill="#17181a" font-weight="700">I4</text>
+        <circle cx="360" cy="170" r="10.1" fill="#f2a600" opacity=".85"/><text x="373.1" y="174" fill="#17181a" font-weight="700">I5</text>
+        <text x="388" y="22" text-anchor="end" fill="#a3191b" font-weight="700">rejected: flat-fee creators ₹337 → off chart</text>
+      </svg>
+      <div class="small muted">Bubble size = base-case visitors. Confidence on the y-axis.</div>
+    </div>
+    <div class="card">
+      <h2>Deliberately rejected / deprioritised</h2>
+      <ul>
+        <li><b>Flat-fee creators / influencers</b> — ₹337 per visitor, 50% show, flagged STOP from 2 Mar. Only a ₹10K <i>pay-per-verified-attendee</i> pilot survives.</li>
+        <li><b>Email nurture blasts</b> — 69.0% vs 68.7% show (no lift); Paid Social leads logged 117 opt-outs.</li>
+        <li><b>Broad awareness / OOH hoardings</b> — impressions are not people and can't be attributed to visits.</li>
+        <li><b>Celebrity headliner as the growth lever</b> — outside a ₹3L budget, binary risk, gate crush (2025 peak 400 admissions/h).</li>
+        <li><b>Per-person AI no-show model</b> — within a channel, intent barely moves show-up (57% vs 62%); show rate is a channel effect, so reallocation beats scoring.</li>
+      </ul>
+    </div>
+    <div class="card tint">
+      <h2>Trade-offs, dependencies, risks</h2>
+      <ul>
+        <li><b>I2 depends on I1</b> → ranked 2nd despite the best raw score.</li>
+        <li><b>I1 and I3 overlap on the same campuses</b> → I3 is judged on entrants from <i>non-partner</i> colleges.</li>
+        <li><b>No double counting</b>: referrals and organic are modelled on top of primary registrants, sequentially.</li>
+        <li><b>Constraint order</b>: campus penetration (test wk 3) → captain bandwidth (Meera owns 2 bets: hire captain leads) → venue/gate capacity (I4).</li>
+        <li><b>Budget</b>: base fits ₹3L with a ₹17K reserve; the stretch tranche moves only to bets passing their gates.</li>
+        <li><b>Calendar risk</b>: December exams and Sankranti (mid-Jan) → back-loaded pace curve (12% by wk 3, 42% by wk 6).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Villuri Venkata Lakshman Shanmukh · contribution estimates are model outputs (analysis/growth_model.py), not facts</span><span>Live and editable in the Growth Center → Strategy bets (the ranking recalculates)</span></div>
 </div>
 
+<!-- ============================ SLIDE 3 ============================ -->
 <div class="s">
-<h1>How we'll know what's working — and act before it's too late</h1>
-<div class="sub">Lesson from 2025: <b>cost per registrant misled</b> (Paid Social looked average at ₹108–124) — but <b>intent quality</b> flagged it by week 4. So we decide on leading indicators, with a minimum sample.</div>
-<div class="g" style="grid-template-columns:1.25fr 1fr">
-<div class="c"><h2>Decision rules (live in the app, editable, backtested on 2025)</h2>
-<table><tr><th>Signal</th><th>Scale</th><th>Flag (1 = FIX, 2+ = STOP)</th></tr>
-<tr><td>Min sample before any verdict</td><td colspan="2">100 registrants (Referrals looked worst in wk 4, ended best ₹69)</td></tr>
-<tr><td>High-intent share (brochure/question)</td><td>≥ 55%</td><td>&lt; 35%</td></tr>
-<tr><td>Spend per high-intent person</td><td>≤ ₹150</td><td>&gt; ₹300</td></tr>
-<tr><td>Opt-out rate</td><td colspan="2">&gt; 6%</td></tr>
-<tr><td>Cancelled + waitlisted share</td><td colspan="2">&gt; 10%</td></tr>
-<tr><td>Post-event: show rate / ₹ per visitor</td><td colspan="2">&lt; 65% / &gt; ₹150</td></tr></table>
-<p><b>Backtest:</b> Paid Social → STOP from 23 Feb, Creators → STOP from 2 Mar, <b>zero false stops</b> on the 5 good channels. ₹89K spent after those dates; redeployed → <b>+410 to +760 net visitors</b> (2,050 → 2,460–2,810, beating the 2,200 goal).</p>
-<h2>Per-bet gates</h2>
-I1 pilot wk 3: ≥1.2× pace & HI ≥55% → sign 25 more colleges; &lt;0.7× → cap at 15, shift to I2/I3 · I2: k ≥0.18 by wk 5 → add tier; &lt;0.10 by wk 6 → stop rewards · I3: ≥20 reg/competition → add formats; &lt;10 → drop · I4: reminder lift ≥5 pts vs holdout → roll out; &lt;2 → stop · I5: two flags after 100 reg → stop. Portfolio: week-6 registrants ≥ 42% of goal (2025 pace curve) to release stretch budget.</div>
-<div class="c"><h2>Growth Center (working product)</h2>
-<b>campusfest-growth-center-gules-gamma.vercel.app</b><br>
-• Measure: funnel vs target in force, any as-of date, pace & projections<br>• Diagnose: scorecard with verdicts + reasons, bottlenecks, what changed<br>• Decide: reallocation simulator, weekly verdict timeline<br>• Execute: tasks/owners/deadlines, editable source data, audit log, reset<br><br>
-<h2>AI Growth Copilot</h2>• Gemini agent with 15 tools over the <i>same</i> metric layer as the dashboard (no hardcoded answers)<br>• <b>Grounding verifier</b>: every figure must trace to tool output; else self-corrects or warns<br>• Labels Fact / Assumption / Inference; says when data can't answer (e.g. colleges, demographics, revenue) + gives a proxy<br>• Proposes tasks/changes → human Confirm → audited<br>• Eval: 22 scripted questions incl. changed data & follow-ups (docs/copilot-eval.md); 39 automated metric tests</div>
-</div>
-<div class="f">Villuri Venkata Lakshman Shanmukh · code: github.com/Shanmukh-Villuri/RISA-LABS-apm-task · rules: analysis/backtest_rules.py</div>
+  <div class="top"><span class="num">3 / 3</span><h1>How we'll know what's working — and act before it's too late</h1></div>
+  <div class="sub"><b>2025 lesson:</b> cost per registrant made Paid Social look average (₹108–124) while <b>intent quality</b> (brochure downloads / questions) exposed it <b>by week 4</b> — 6 weeks before any visitor existed. So every bet is judged on leading indicators, against a plan pace curve, and only after a minimum sample.</div>
+
+  <div class="card" style="padding:8px 10px">
+    <table>
+      <tr><th style="width:150px">Bet</th><th style="width:230px">Critical variable · biggest risk</th><th style="width:220px">Early signal (when)</th><th style="width:140px"><span style="color:#0b6b2a">Scale if</span></th><th style="width:150px"><span style="color:#8a5a00">Change if</span></th><th style="width:150px"><span style="color:#a3191b">Stop if</span></th><th>Action when it moves</th></tr>
+      <tr><td><b>I1 Campus Captains</b></td><td>Registrants per partner college · colleges sign but don't activate; exam weeks</td><td>Registrants/college vs pace, high-intent share (wk 3 pilot)</td><td>≥ 1.2× pace and HI ≥ 55%</td><td>0.7–1.2× pace</td><td>&lt; 0.7× pace after 3 wks</td><td>Scale: sign 25 more colleges. Change: swap inactive captains, add an I3 contest on campus. Stop: cap at 15 colleges, move ₹ to I2/I3.</td></tr>
+      <tr><td><b>I2 Squad Pass</b></td><td>Referral coefficient k · reward gaming, slow ramp</td><td>Invite rate at registration; k (from wk 5, after ramp)</td><td>k ≥ 0.18</td><td>k 0.10–0.18</td><td>k &lt; 0.10 by wk 6</td><td>Add a reward tier · change reward to group perks · keep only the free share link.</td></tr>
+      <tr><td><b>I3 Compete-to-Come</b></td><td>Entrants per format · cannibalising I1</td><td>Entries per format; % from non-partner colleges (wk 3–5)</td><td>≥ 20 per format and ≥ 30% new colleges</td><td>10–20 per format</td><td>&lt; 10 after 3 wks</td><td>Add formats / prizes · merge formats · drop format, reassign the budget.</td></tr>
+      <tr><td><b>I4 Show-Up Engine</b></td><td>Registrant → visitor rate · message fatigue, empty shuttles</td><td>Re-confirm rate at T-7 vs 20% holdout; waitlist = 0 at T-3</td><td>Lift ≥ 5 pts vs holdout</td><td>Lift 2–5 pts</td><td>Lift &lt; 2 pts</td><td>Roll out to all · change timing/copy · stop reminders, keep the waitlist fix.</td></tr>
+      <tr><td><b>I5 Paid retargeting</b></td><td>₹ per high-intent person · low-intent sign-ups</td><td>HI share, ₹/HI, opt-outs, drop rate at 100 registrants</td><td>HI ≥ 55% and ₹/HI ≤ ₹150</td><td>1 flag</td><td>2+ flags</td><td>Raise cap to ₹60K · change audience/creative in a week · pause; the cap flows to I2.</td></tr>
+      <tr style="background:#f6f9fd"><td><b>Portfolio</b></td><td>Registrants vs goal · late-season shortfall</td><td>Registrants vs 2025 pace curve (wk 6 = 42%)</td><td>≥ 42% of goal at wk 6</td><td>35–42%</td><td>&lt; 35%</td><td>Release the stretch tranche · rebalance to the cheapest SCALE channels · re-plan the target honestly.</td></tr>
+    </table>
+    <div class="small muted" style="margin-top:4px">Channel flags (live in the app, editable): high-intent share &lt; 35% · ₹ per high-intent &gt; ₹300 · opt-outs &gt; 6% · cancelled + waitlisted &gt; 10% · post-event show &lt; 65% / ₹ per visitor &gt; ₹150. One flag = FIX, two = STOP; no verdict below 100 registrants.</div>
+  </div>
+
+  <div class="row" style="grid-template-columns: 590px 1fr; margin-top:12px">
+    <div class="card">
+      <h2>Proof: the same rules, run weekly on 2025</h2>
+      <table class="grid-v">
+        <tr><th style="text-align:left">Week ending</th><th>9 Feb</th><th>16 Feb</th><th>23 Feb</th><th>2 Mar</th><th>9 Mar</th><th>16 Mar</th><th>23 Mar</th><th>6 Apr</th></tr>
+        <tr><td>Paid Social</td><td><span class="chip v-stop">STOP</span></td><td><span class="chip v-fix">FIX</span></td><td><span class="chip v-stop">STOP</span></td><td><span class="chip v-stop">STOP</span></td><td><span class="chip v-stop">STOP</span></td><td><span class="chip v-stop">STOP</span></td><td><span class="chip v-stop">STOP</span></td><td><span class="chip v-stop">STOP</span></td></tr>
+        <tr><td>Creator Partners</td><td>—</td><td><span class="chip v-learn">LEARN</span></td><td><span class="chip v-learn">LEARN</span></td><td><span class="chip v-stop">STOP</span></td><td><span class="chip v-stop">STOP</span></td><td><span class="chip v-stop">STOP</span></td><td><span class="chip v-stop">STOP</span></td><td><span class="chip v-stop">STOP</span></td></tr>
+        <tr><td>Campus Ambassadors</td><td><span class="chip v-scale">SCALE</span></td><td><span class="chip v-scale">SCALE</span></td><td><span class="chip v-scale">SCALE</span></td><td><span class="chip v-scale">SCALE</span></td><td><span class="chip v-scale">SCALE</span></td><td><span class="chip v-scale">SCALE</span></td><td><span class="chip v-scale">SCALE</span></td><td><span class="chip v-scale">SCALE</span></td></tr>
+        <tr><td>Student Referrals</td><td>—</td><td><span class="chip v-learn">LEARN</span></td><td><span class="chip v-learn">LEARN</span></td><td><span class="chip v-learn">LEARN</span></td><td><span class="chip v-learn">LEARN</span></td><td><span class="chip v-scale">SCALE</span></td><td><span class="chip v-scale">SCALE</span></td><td><span class="chip v-scale">SCALE</span></td></tr>
+      </table>
+      <div style="margin-top:6px">Zero false STOPs on the 5 good channels (the minimum-sample rule protected late-ramping Referrals). <b>₹89K</b> went to Paid Social / Creators after their persistent STOP → redeployed at peer cost: <b>+410 to +760 net visitors</b>.</div>
+    </div>
+    <div class="card tint">
+      <h2>How the Growth Center + AI copilot run this loop</h2>
+      <div class="row" style="grid-template-columns: 1fr 1fr; gap:10px">
+        <ul>
+          <li><b>Dashboard</b> computes every verdict above live, for any as-of date, from deduped source data; thresholds are editable</li>
+          <li><b>Pace vs plan curve</b> and run-rate projections with their assumptions stated</li>
+          <li><b>Decide page:</b> reallocation simulator (flags small samples) + weekly verdict timeline</li>
+          <li><b>Tasks</b> with owners and deadlines; every change audited</li>
+        </ul>
+        <ul>
+          <li><b>AI copilot</b> (Gemini + 15 data tools on the same metric layer): “Why is Paid Social STOP?”, “What changed this week?”, “Simulate ₹20K to referrals”</li>
+          <li><b>Grounding verifier:</b> every figure must match tool output, else the model self-corrects or warns</li>
+          <li>Says when the data can't answer (colleges, demographics, revenue) and gives a proxy</li>
+          <li>Proposes the task → <b>human Confirm</b> → saved and audited</li>
+        </ul>
+      </div>
+      <div style="margin-top:6px"><b>Live:</b> campusfest-growth-center-gules-gamma.vercel.app &nbsp;·&nbsp; <b>Code:</b> github.com/Shanmukh-Villuri/RISA-LABS-apm-task</div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:12px; padding:10px 15px">
+    <div class="row" style="grid-template-columns: 170px 1fr 1fr 1fr 1fr; gap:12px; align-items:start">
+      <h2 style="margin:2px 0 0">Operating cadence</h2>
+      <div><b>Daily</b> · copilot status check: pace vs plan, new flags, overdue tasks. Anything flagged gets an owner the same day.</div>
+      <div><b>Weekly (Mon)</b> · verdict review → reallocation in the simulator → tasks with owners and deadlines; budget moves only to SCALE channels.</div>
+      <div><b>Gates</b> · wk 3 pilot (I1 scale-out) · wk 6 portfolio pace (stretch tranche) · wk 9 last reallocation + venue/gate lock.</div>
+      <div><b>Event week</b> · T-7 / T-2 confirm-or-release, waitlist = 0 at T-3, live check-in counts vs plan, shuttle loads.</div>
+    </div>
+  </div>
+  <div class="foot"><span>Villuri Venkata Lakshman Shanmukh · rules backtest: analysis/backtest_rules.py · the app's rule engine reproduces it week by week (automated test)</span><span>HI = high-intent (brochure download or question) · pace curve = 2025 cumulative registration shape</span></div>
 </div>
 </body></html>

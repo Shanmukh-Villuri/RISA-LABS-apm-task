@@ -24,13 +24,14 @@ const MAX_GROUNDING_CORRECTIONS = 2;
 const MAX_RESULT_CHARS = 24_000;
 
 /**
- * Fallback chain, strongest first. Free-tier Gemini models are often overloaded
+ * Fallback chain, most reliable first (measured: lite models answer in 3-10s and passed the eval;
+ * the full Flash models were often overloaded or slow on the free tier). Free-tier models are often overloaded
  * (503) or slow, so each attempt has a timeout and the next model takes over.
  * Override with GEMINI_MODEL="model-a,model-b".
  */
 export function modelCandidates(): string[] {
   const env = process.env.GEMINI_MODEL?.split(",").map((s) => s.trim()).filter(Boolean);
-  return env?.length ? env : ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"];
+  return env?.length ? env : ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.8-flash", "gemini-3.7-flash"];
 }
 const ATTEMPT_TIMEOUT_MS = Number(process.env.GEMINI_TIMEOUT_MS ?? 20_000);
 
