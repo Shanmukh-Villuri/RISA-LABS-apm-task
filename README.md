@@ -302,7 +302,7 @@ How the product meets the brief:
 - data limits and execution
 - follow-ups and **changed data** (spend edited and targets replaced *before* asking)
 
-Full transcript and results: [`docs/copilot-eval.md`](docs/copilot-eval.md).
+**Latest full run: 21 / 22 passed** ([`docs/copilot-eval.md`](docs/copilot-eval.md)). Every answer that was returned passed every check, including the grounding verifier. The one failure (case 18) got no answer at all because it hit the free-tier per-minute rate limit during a back-to-back run. Re-run alone, it passes ([`docs/copilot-eval-rerun-18.md`](docs/copilot-eval-rerun-18.md)). Typical latency was 3–8 s.
 
 ---
 
