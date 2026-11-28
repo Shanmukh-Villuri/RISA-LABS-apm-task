@@ -1,0 +1,90 @@
+{
+ "2025-01-26": {
+  "C01": "LEARNING",
+  "C06": "LEARNING"
+ },
+ "2025-02-02": {
+  "C01": "LEARNING",
+  "C02": "LEARNING",
+  "C04": "LEARNING",
+  "C06": "LEARNING"
+ },
+ "2025-02-09": {
+  "C01": "SCALE",
+  "C02": "STOP",
+  "C04": "LEARNING",
+  "C06": "LEARNING"
+ },
+ "2025-02-16": {
+  "C01": "SCALE",
+  "C02": "FIX",
+  "C03": "LEARNING",
+  "C04": "LEARNING",
+  "C05": "LEARNING",
+  "C06": "LEARNING",
+  "C07": "LEARNING"
+ },
+ "2025-02-23": {
+  "C01": "SCALE",
+  "C02": "STOP",
+  "C03": "LEARNING",
+  "C04": "LEARNING",
+  "C05": "LEARNING",
+  "C06": "SCALE",
+  "C07": "LEARNING"
+ },
+ "2025-03-02": {
+  "C01": "SCALE",
+  "C02": "STOP",
+  "C03": "STOP",
+  "C04": "LEARNING",
+  "C05": "LEARNING",
+  "C06": "FIX",
+  "C07": "LEARNING"
+ },
+ "2025-03-09": {
+  "C01": "SCALE",
+  "C02": "STOP",
+  "C03": "STOP",
+  "C04": "LEARNING",
+  "C05": "LEARNING",
+  "C06": "SCALE",
+  "C07": "LEARNING"
+ },
+ "2025-03-16": {
+  "C01": "SCALE",
+  "C02": "STOP",
+  "C03": "STOP",
+  "C04": "SCALE",
+  "C05": "SCALE",
+  "C06": "SCALE",
+  "C07": "LEARNING"
+ },
+ "2025-03-23": {
+  "C01": "SCALE",
+  "C02": "STOP",
+  "C03": "STOP",
+  "C04": "SCALE",
+  "C05": "SCALE",
+  "C06": "SCALE",
+  "C07": "SCALE"
+ },
+ "2025-03-30": {
+  "C01": "SCALE",
+  "C02": "STOP",
+  "C03": "STOP",
+  "C04": "SCALE",
+  "C05": "SCALE",
+  "C06": "FIX",
+  "C07": "SCALE"
+ },
+ "2025-04-06": {
+  "C01": "SCALE",
+  "C02": "STOP",
+  "C03": "STOP",
+  "C04": "SCALE",
+  "C05": "SCALE",
+  "C06": "SCALE",
+  "C07": "SCALE"
+ }
+}

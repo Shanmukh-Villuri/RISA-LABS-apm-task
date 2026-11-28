@@ -82,6 +82,9 @@ def main():
         t["drop_rate"] = t.dr / t.regs.clip(lower=1)
         grid[day.strftime("%d %b")] = {cid: verdict(row) for cid, row in t.iterrows()}
 
+    import json
+    out = {pd.Timestamp(f"{k} 2025").strftime("%Y-%m-%d"): {c: v.split(":")[0] for c, v in row.items()} for k, row in grid.items()}
+    (Path(__file__).resolve().parents[1] / "web" / "tests" / "expected_verdicts.json").write_text(json.dumps(out, indent=1))
     table = pd.DataFrame(grid).fillna("not live")
     names = x["Campaigns"].set_index("campaign_id").campaign_name
     table.index = [f"{i} {names[i]}" for i in table.index]

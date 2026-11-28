@@ -61,7 +61,8 @@ function makePostgres(url: string): Db {
 // --------------------------------------------------------------------- PGlite
 async function makePglite(dataDir?: string): Promise<Db> {
   const { PGlite, types } = await import("@electric-sql/pglite");
-  const pg = new PGlite(dataDir, {
+  const pg = new PGlite({
+    dataDir,
     parsers: {
       [types.INT8]: toNum,
       [types.NUMERIC]: toNum,

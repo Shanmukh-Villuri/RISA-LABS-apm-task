@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
+// Every page reads live campaign data that the team (or the copilot) can change
+// at any time, so we render dynamically instead of using Cache Components.
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  serverExternalPackages: ["@electric-sql/pglite"],
   turbopack: {
     rules: {
       "*.css": {
