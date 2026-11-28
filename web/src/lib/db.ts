@@ -96,7 +96,7 @@ export async function createDb(opts?: { url?: string; pgliteDir?: string; memory
   const url = opts?.url ?? process.env.DATABASE_URL;
   if (url) return makePostgres(url);
   // Offline fallback for local development without Supabase.
-  return makePglite(process.env.PGLITE_DIR ?? ".pglite");
+  return makePglite(process.env.PGLITE_DIR ?? "../.local-db");
 }
 
 // Singleton for the Next.js server runtime.

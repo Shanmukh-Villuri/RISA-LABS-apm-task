@@ -20,10 +20,13 @@ export interface SimCampaign {
   basis: "observed" | "predicted";
   avg_cost_per_visitor: number | null;
   visitors_basis: number;
+  registrants: number;
+  low_sample: boolean;   // below rule_min_sample_registrants: cost basis is unreliable
 }
 
 export function simBasis(rows: CampaignMetrics[], phase: Phase, a: Record<string, number>): SimCampaign[] {
   const show = a.show_rate_confirmed ?? 0.75;
+  const minSample = a.rule_min_sample_registrants ?? 100;
   const tot = rows.reduce((s, r) => ({ hi: s.hi + Number(r.high_intent_people), ppl: s.ppl + Number(r.identified_people) }), { hi: 0, ppl: 0 });
   const portHi = tot.ppl ? tot.hi / tot.ppl : 0.5;
   return rows
@@ -45,6 +48,8 @@ export function simBasis(rows: CampaignMetrics[], phase: Phase, a: Record<string
         campaign_id: r.campaign_id!, label: r.label, spend_inr: spend, basis,
         avg_cost_per_visitor: spend > 0 && visitors > 0 ? spend / visitors : null,
         visitors_basis: Math.round(visitors),
+        registrants: Number(r.registrants),
+        low_sample: Number(r.registrants) < minSample,
       };
     });
 }
@@ -59,14 +64,19 @@ export function simulateMoves(basis: SimCampaign[], moves: Move[], diminishing =
     if (!to) issues.push(`Unknown target campaign ${m.to}.`);
     if (from && from.avg_cost_per_visitor === null) issues.push(`${from.label} has no paid cost basis (no spend or no visitors).`);
     if (to && to.avg_cost_per_visitor === null) issues.push(`${to.label} has no paid cost basis (no spend or no visitors), so added spend cannot be priced.`);
-    if (issues.length) return { ...m, lost_visitors: null, gained_visitors: null, net_visitors: null, issues };
+    if (issues.length) return { ...m, lost_visitors: null, gained_visitors: null, net_visitors: null, issues, warnings: [] as string[] };
+    const warnings: string[] = [];
+    for (const c of [from!, to!]) {
+      if (c.low_sample) warnings.push(`${c.label} has only ${c.registrants} registrants (below the minimum sample) — its cost basis is unreliable; channels that ramp late (e.g. referrals) look expensive early.`);
+      if (c.basis === "predicted") warnings.push(`${c.label}: visitors are predicted from confirmed registrants (assumption), not observed.`);
+    }
     const lost = m.amount_inr / from!.avg_cost_per_visitor!;
     const gained = m.amount_inr / (to!.avg_cost_per_visitor! * (1 + diminishing));
     return {
       ...m,
       from_label: from!.label, to_label: to!.label,
       from_cpv: Math.round(from!.avg_cost_per_visitor!), to_marginal_cpv: Math.round(to!.avg_cost_per_visitor! * (1 + diminishing)),
-      lost_visitors: Math.round(lost), gained_visitors: Math.round(gained), net_visitors: Math.round(gained - lost), issues,
+      lost_visitors: Math.round(lost), gained_visitors: Math.round(gained), net_visitors: Math.round(gained - lost), issues, warnings: [...new Set(warnings)],
     };
   });
   const net = lines.reduce((s, l) => s + (l.net_visitors ?? 0), 0);

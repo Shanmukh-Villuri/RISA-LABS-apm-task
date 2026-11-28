@@ -45,7 +45,7 @@ export function Simulator({ basis, diminishing, initial }: { basis: SimCampaign[
           </tbody>
         </table>
       </div>
-      {sim.lines.flatMap((l) => l.issues).map((iss, i) => <div key={i} className="rounded bg-amber-50 px-2 py-1 text-[12px] text-amber-900">{iss}</div>)}
+      {[...new Set(sim.lines.flatMap((l) => [...l.issues, ...l.warnings]))].map((iss, i) => <div key={i} className="rounded bg-amber-50 px-2 py-1 text-[12px] text-amber-900">{iss}</div>)}
       <div className="flex flex-wrap items-center gap-3">
         <button onClick={() => setMoves([...moves, { from: basis[0]?.campaign_id ?? "", to: basis[1]?.campaign_id ?? "", amount_inr: 10000 }])} className="inline-flex items-center gap-1 rounded-md bg-slate-100 px-2.5 py-1.5 text-[12px] font-medium"><Plus size={13} /> Add move</button>
         <label className="flex items-center gap-2 text-[12px] text-ink-2">Diminishing returns on added spend

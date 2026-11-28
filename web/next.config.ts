@@ -4,6 +4,8 @@ import type { NextConfig } from "next";
 // at any time, so we render dynamically instead of using Cache Components.
 const nextConfig: NextConfig = {
   serverExternalPackages: ["@electric-sql/pglite"],
+  // "Restore demo plan data" reads this SQL file at runtime.
+  outputFileTracingIncludes: { "/**": ["./db/app_seed.sql"] },
   turbopack: {
     rules: {
       "*.css": {
