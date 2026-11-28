@@ -70,7 +70,7 @@ export function Pill({ children, tone = "slate" }: { children: ReactNode; tone?:
     red: "bg-red-50 text-red-800",
     violet: "bg-violet-50 text-violet-800",
   };
-  return <span className={clsx("inline-flex items-center rounded px-1.5 py-px text-[11px] font-medium", tones[tone])}>{children}</span>;
+  return <span className={clsx("inline-flex items-center whitespace-nowrap rounded px-1.5 py-px text-[11px] font-medium", tones[tone])}>{children}</span>;
 }
 
 /** Progress meter against a goal. Fill carries state; track is a lighter step of the same hue. */

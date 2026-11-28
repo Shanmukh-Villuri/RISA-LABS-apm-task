@@ -114,7 +114,8 @@ export async function runAgent(opts: {
             systemInstruction: system,
             tools: [{ functionDeclarations: TOOL_DECLARATIONS as never }],
             temperature: 0.2,
-            abortSignal: AbortSignal.timeout(ATTEMPT_TIMEOUT_MS),
+            // first choice gets the normal budget; fallbacks (and the retry round) get more time
+            abortSignal: AbortSignal.timeout(modelIdx === 0 && !waitedForQuota ? ATTEMPT_TIMEOUT_MS : ATTEMPT_TIMEOUT_MS * 1.75),
             ...(/^gemini-3/.test(model) ? { thinkingConfig: { thinkingLevel: (process.env.GEMINI_THINKING ?? "LOW").toUpperCase() as never } } : {}),
           },
         });
@@ -128,11 +129,13 @@ export async function runAgent(opts: {
           await opts.emit({ type: "status", text: `${model} is ${why}; switching to ${candidates[modelIdx]}…` });
           continue;
         }
-        // Every model failed. If it was a per-minute quota, wait once and retry the chain.
-        if (!waitedForQuota && /429|RESOURCE_EXHAUSTED|quota/i.test(String((e as Error).message))) {
+        // Every model failed. Quota or overload/timeouts are usually transient: wait once and retry the chain.
+        if (!waitedForQuota && isRetryable(e)) {
           waitedForQuota = true;
-          await opts.emit({ type: "status", text: "All models are at their per-minute quota — waiting 20 seconds and retrying…" });
-          await sleep(20_000);
+          const quota = /429|RESOURCE_EXHAUSTED|quota/i.test(String((e as Error).message));
+          await opts.emit({ type: "status", text: quota ? "All models are at their per-minute quota — waiting 20 seconds and retrying…" : "The AI service is busy — retrying once…" });
+          await sleep(quota ? 20_000 : 3_000);
+          for (const m of candidates) cooldown.delete(m);
           modelIdx = 0;
           resetSignatures(contents);
           continue;

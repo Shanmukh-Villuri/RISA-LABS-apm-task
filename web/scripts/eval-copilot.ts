@@ -52,7 +52,7 @@ const CASES: Case[] = [
   { id: 21, group: "Changed data", asOf: "2025-04-20",
     before: "insert into src_campaign_daily (campaign_name, activity_date, marketing_spend_inr, activity_id, campaign_id, platform) values ('Student Referrals','2025-04-01',50000,'EVAL-C05-0401','C05','manual test')",
     after: "delete from src_campaign_daily where activity_id = 'EVAL-C05-0401'",
-    q: "What is Student Referrals' cost per verified visitor now, and is it still a channel to scale?", check: { must: [/25[01]/], mustNot: [/₹69\b/] } },
+    q: "What is Student Referrals' cost per verified visitor now, and is it still a channel to scale?", check: { must: [/25[01]/], mustNot: [/₹69(\.1)?\s*(per|\/)/i] } }, // ₹69,000 (new total spend) is fine; the old ₹69/visitor is not
   { id: 22, group: "Changed data", asOf: "2025-04-20",
     before: "insert into src_targets (effective_at, identified_external_people_goal, registration_goal, unique_external_visitors_goal, marketing_budget_inr, target_version) values ('2025-04-01T09:00:00', 3800, 3400, 2500, 320000, 'Eval stretch plan')",
     after: "delete from src_targets where target_version = 'Eval stretch plan'",

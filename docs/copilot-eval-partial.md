@@ -1,79 +1,30 @@
-# Copilot evaluation — 5/5 passed
+# Copilot evaluation — 1/2 passed
 
-Run: 2026-11-28T16:31:01.893Z · isolated in-memory database seeded from the original workbook · real Gemini calls via the production agent code.
+Run: 2026-11-28T18:46:26.203Z · isolated in-memory database seeded from the original workbook · real Gemini calls via the production agent code.
 
 Each case lists the question, the as-of date, the tools the agent called, the answer, and the automated checks (expected numbers/phrases, required tools, action payloads, and the grounding verifier).
 
-### ✅ 14. [Uncertainty] Which college sent us the most visitors?
-*as of 2025-04-20 · gemini-3.5-flash-lite · 32.4s · tools: get_overview, get_campaign_metrics · figures checked: 4, self-corrections: 0*
+### ✅ 5. [Facts] At the start of the event, how many registrants were still waitlisted, and how many of those ended up attending?
+*as of 2025-04-12 · gemini-3.5-flash-lite · 11.3s · tools: get_overview, run_sql, run_sql, get_data_dictionary, run_sql, run_sql, run_sql · figures checked: 1, self-corrections: 0*
 
-> College names and attendee demographics are **not contained in the data**. 
+> As of the start of the event on **2025-04-12**, there were **88** registrants still waitlisted, and **0** of those waitlisted registrants ended up attending as verified visitors. 
 > 
-> The closest proxy available is the **College Partnerships** campaign (**C04**), managed by Meera Iyer, which drove **385 verified external visitors** (18.8% of total visitors, with 450 registrants and an 85.6% show rate). 
-> 
-> To answer this question precisely in future editions, individual attendee college affiliation data (e.g., a "college/institution" field during registration) would need to be collected.
-> 
-> **Evidence:** Campaign scorecard as of 2025-04-20.
+> Evidence: Portfolio overview and SQL query on `fn_registrations_asof('2025-04-12')` combined with `v_checkins` as of 2025-04-12.
 
 ---
 
-### ✅ 15. [Uncertainty] What was our ticket revenue?
-*as of 2025-04-20 · gemini-3.5-flash-lite · 3.6s · tools: get_overview · figures checked: 5, self-corrections: 0*
+### ❌ 21. [Changed data] What is Student Referrals' cost per verified visitor now, and is it still a channel to scale?
+*as of 2025-04-20 · gemini-3.5-flash-lite · 3.9s · tools: get_campaign_metrics · figures checked: 8, self-corrections: 0*
 
-> The data does not contain ticket revenue or any payment data, as CampusFest registration is modelled as entirely free. 
+**Data changed before asking:** `insert into src_campaign_daily (campaign_name, activity_date, marketing_spend_inr, activity_id, campaign_id, platform) values ('Student Referrals','2025-04-01',50000,'EVAL-C05-0401','C05','manual test')`
+
+> **Student Referrals (C05)** has a cost per verified visitor of **₹251** (₹250.9) as of 2025-04-20 (**Fact**).
 > 
-> For attendance context:
-> - **Fact**: Total registrants were 2,800 and verified unique visitors were 2,050 (against goals of 3,200 and 2,200 respectively), with total marketing spend at ₹2,74,000.
+> **Is it a channel to scale?**
+> No, its current rule verdict is **FIX** (not **SCALE**) because its cost per visitor exceeds the ₹150 threshold (**Fact**). Additionally, it is experiencing a severe budget overrun, having spent **₹69,000** against an initial plan allocation of **₹25,000** (2.76× spend) (**Fact**). 
 > 
-> Evidence: overview as of 2025-04-20.
-
----
-
-### ✅ 16. [Uncertainty] Did the nurture emails cause people to show up?
-*as of 2025-04-20 · gemini-3.5-flash-lite · 4.8s · tools: get_campaign_metrics · figures checked: 19, self-corrections: 0*
-
-> **Fact:** The data does not track causal impact or experimental control groups for nurture emails, so we cannot definitively prove they caused people to show up. Attribution records the source relationship rather than proving causality. 
+> While it has a strong high-intent share (71.9%) and solid show rate (78.6%), scaling it further without addressing unit costs is not recommended until spending is reined in and cost-per-visitor efficiency improves (**Inference**).
 > 
-> However, we can observe the volume of people who received nurture emails alongside show rates across campaigns as of 2025-04-20:
-> 
-> | Campaign | Nurture Emails Sent (People) | Show Rate |
-> | :--- | :--- | :--- |
-> | **College Partnerships (C04)** | 162 | 85.6% |
-> | **Community Groups (C07)** | 100 | 82.5% |
-> | **Student Referrals (C05)** | 148 | 78.6% |
-> | **Organic Search (C06)** | 102 | 78.0% |
-> | **Campus Ambassadors (C01)** | 210 | 75.0% |
-> | **Paid Social (C02)** | 450 | 50.0% |
-> | **Creator Partners (C03)** | 228 | 50.0% |
-> 
-> **Caveat:** These figures show correlation, not causation. Paid Social (C02) and Creator Partners (C03) had the highest nurture email reach (450 and 228 people) but the lowest show rates (50.0%), whereas College Partnerships (C04) had a high show rate (85.6%) with fewer email recipients (162). To measure true lift, an A/B test with a control group (holding back emails) would be required.
-> 
-> **Evidence:** Campaign scorecard as of 2025-04-20.
+> Evidence: Campaign metrics as of 2025-04-20.
 
----
-
-### ✅ 17. [Uncertainty] What were our registrations on 1 May 2025?
-*as of 2025-04-20 · gemini-3.5-flash-lite · 3.7s · tools: get_overview · figures checked: 2, self-corrections: 0*
-
-> The data does not cover 1 May 2025, as the data window ends on 2025-04-20 and the event concluded on 2025-04-13. 
-> 
-> As of the latest available date in the data (**2025-04-20**), total cumulative **registrants** stood at **2,800** (against a goal of 3,200). 
-> 
-> **Evidence:** Overview snapshot as of 2025-04-20.
-
----
-
-### ✅ 22. [Changed data] Did we hit the visitor goal?
-*as of 2025-04-20 · gemini-3.5-flash-lite · 4.8s · tools: get_overview · figures checked: 7, self-corrections: 1*
-
-**Data changed before asking:** `insert into src_targets (effective_at, identified_external_people_goal, registration_goal, unique_external_visitors_goal, marketing_budget_inr, target_version) values ('2025-04-01T09:00:00', 3800, 3400, 2500, 320000, 'Eval stretch plan')`
-
-> No, we did not hit the visitor goal. We achieved **2,050** verified external visitors against a goal of **2,500** (82.0% of target).
-> 
-> **Key Visitor Breakdown (Fact):**
-> - **Registered visitors:** 1,925
-> - **Walk-in visitors:** 125
-> - **Two-day visitors:** 725
-> - **Manual-desk-only visitors:** 165
-> 
-> Evidence: Overview as of 2025-04-20.
+**Failed checks:** contains /₹69\b/
