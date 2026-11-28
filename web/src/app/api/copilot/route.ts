@@ -30,7 +30,7 @@ export async function POST(req: Request) {
   }
   const history = await db.query<{ role: "user" | "assistant"; content: string }>(
     "select role, content from chat_messages where thread_id = $1 order by id", [threadId]);
-  await db.query("insert into chat_messages (thread_id, role, content, meta) values ($1, 'user', $2, $3::jsonb)",
+  await db.query("insert into chat_messages (thread_id, role, content, meta) values ($1, 'user', $2, $3::text::jsonb)",
     [threadId, message, JSON.stringify({ as_of: asOf, page: body.page ?? "/" })]);
 
   const enc = new TextEncoder();
@@ -45,14 +45,14 @@ export async function POST(req: Request) {
           emit: async (e: AgentEvent) => {
             if (e.type === "final") {
               const [row] = await db.query<{ id: number }>(
-                "insert into chat_messages (thread_id, role, content, meta) values ($1, 'assistant', $2, $3::jsonb) returning id",
+                "insert into chat_messages (thread_id, role, content, meta) values ($1, 'assistant', $2, $3::text::jsonb) returning id",
                 [tid, e.text, JSON.stringify({
                   as_of: asOf, model: e.model, steps: e.steps, actions: e.actions, grounding: e.grounding,
                   trace: e.trace.map((t) => ({ name: t.name, args: t.args, ok: t.ok, ms: t.ms, result: t.result })),
                 })]);
               send({ ...e, messageId: row.id, trace: e.trace.map((t) => ({ name: t.name, args: t.args, ok: t.ok, ms: t.ms, result: t.result })) });
             } else if (e.type === "error") {
-              await db.query("insert into chat_messages (thread_id, role, content, meta) values ($1, 'assistant', $2, $3::jsonb)",
+              await db.query("insert into chat_messages (thread_id, role, content, meta) values ($1, 'assistant', $2, $3::text::jsonb)",
                 [tid, `⚠️ ${e.text}`, JSON.stringify({ error: true })]);
               send(e);
             } else send(e);

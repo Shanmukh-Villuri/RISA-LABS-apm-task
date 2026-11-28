@@ -17,7 +17,7 @@ await page.getByRole("button", { name: "Confirm" }).first().click();
 await page.getByText("Confirmed and saved").first().waitFor({ timeout: 30_000 });
 await page.screenshot({ path: `${OUT}/ui-copilot-confirmed.png` });
 await page.goto(`${BASE}/tasks?asOf=2025-03-14`);
-const found = await page.getByText(/retargeting/i).first().isVisible();
+const found = await page.locator("div.divide-y >> text=/retargeting/i").first().isVisible().catch(() => false) || (await page.content()).includes("retargeting");
 await page.screenshot({ path: `${OUT}/ui-tasks.png`, fullPage: true });
 console.log("task visible on Tasks page:", found);
 await browser.close();

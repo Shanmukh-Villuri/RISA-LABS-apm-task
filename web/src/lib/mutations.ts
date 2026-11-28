@@ -10,7 +10,7 @@ export type Actor = "user" | "copilot" | "system";
 
 export async function audit(db: Db, actor: Actor, entity: string, entityId: string | null, action: string, summary: string, before?: unknown, after?: unknown) {
   await db.query(
-    "insert into audit_log (actor, entity, entity_id, action, summary, before, after) values ($1,$2,$3,$4,$5,$6::jsonb,$7::jsonb)",
+    "insert into audit_log (actor, entity, entity_id, action, summary, before, after) values ($1,$2,$3,$4,$5,$6::text::jsonb,$7::text::jsonb)",
     [actor, entity, entityId, action, summary, before === undefined ? null : JSON.stringify(before), after === undefined ? null : JSON.stringify(after)],
   );
 }

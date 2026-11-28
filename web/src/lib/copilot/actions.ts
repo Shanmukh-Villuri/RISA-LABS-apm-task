@@ -58,7 +58,7 @@ export async function proposeAction(db: Db, threadId: string | null, kind: strin
   if (!ACTION_TYPES.includes(kind as ActionType)) throw new Error(`action_type must be one of ${ACTION_TYPES.join(", ")}.`);
   await dryRun(db, kind as ActionType, payload); // surfaces validation errors to the model
   const id = randomUUID();
-  await db.query("insert into pending_actions (id, thread_id, kind, payload, summary) values ($1,$2,$3,$4::jsonb,$5)",
+  await db.query("insert into pending_actions (id, thread_id, kind, payload, summary) values ($1,$2,$3,$4::text::jsonb,$5)",
     [id, threadId, kind, JSON.stringify(payload), summary]);
   return { pending_action_id: id, status: "pending", note: "Shown to the user as a card with Confirm / Reject. Nothing has been changed yet." };
 }
@@ -74,7 +74,7 @@ export async function resolveAction(db: Db, id: string, decision: "confirm" | "r
   }
   const result = await db.tx(async (tx) => {
     const r = await execute(tx, a.kind, a.payload);
-    await tx.query("update pending_actions set status = 'confirmed', resolved_at = now(), result = $2::jsonb where id = $1", [id, JSON.stringify(r ?? null)]);
+    await tx.query("update pending_actions set status = 'confirmed', resolved_at = now(), result = $2::text::jsonb where id = $1", [id, JSON.stringify(r ?? null)]);
     return r;
   });
   return { status: "confirmed", summary: a.summary, result };

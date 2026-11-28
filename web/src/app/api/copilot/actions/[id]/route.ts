@@ -16,7 +16,7 @@ export async function POST(req: Request, { params }: { params: Promise<{ id: str
     const [a] = await db.query<{ thread_id: string | null; summary: string }>("select thread_id, summary from pending_actions where id = $1", [id]);
     if (a?.thread_id) {
       const r = res.result as { id?: number } | undefined;
-      await db.query("insert into chat_messages (thread_id, role, content, meta) values ($1, 'assistant', $2, $3::jsonb)", [
+      await db.query("insert into chat_messages (thread_id, role, content, meta) values ($1, 'assistant', $2, $3::text::jsonb)", [
         a.thread_id,
         decision === "confirm"
           ? `✅ The user confirmed: ${a.summary}${r?.id ? ` (task #${r.id})` : ""}. The change is now saved.`
